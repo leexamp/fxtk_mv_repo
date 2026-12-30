@@ -1,0 +1,10 @@
+build/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.ppm
+output/*.mp4
+renders/
+__pycache__/
+*.pyc

@@ -1,0 +1,5127 @@
+[
+ {
+  "id": "boot_hairline",
+  "t_start": 0.043231,
+  "scene": "boot",
+  "kind": "boot",
+  "motif": "M_BOOT_DARK",
+  "palette_state": "off",
+  "layout": "L_BOOT_SOLO",
+  "variant": 0,
+  "lines": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "moment": "Black room splits open along one luminous hairline into the first native CORE terminal window.",
+  "trigger": "Power switch closes at t=0",
+  "end_event": "Protection toggle flips on CORE header",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "hairline crack opens horizontally from center"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 980,
+   "fy1": 520,
+   "z0": 1.04,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_BOOT_DARK",
+   "window_layout": "L_BOOT_SOLO",
+   "variant": 0,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "boot_pieces",
+  "t_start": 3.966308,
+  "scene": "boot",
+  "kind": "boot",
+  "motif": "M_BOOT_DARK",
+  "palette_state": "off",
+  "layout": "L_TRIAD",
+  "variant": 1,
+  "lines": [
+   3,
+   4
+  ],
+  "moment": "Pieces of the persona are laid out on the desk: CORE terminal left, PARAM drawer right, CODE block bottom-right.",
+  "trigger": "Line 4 Lay down your pieces sung",
+  "end_event": "OBJECT CREATION downbeat",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "three window pieces slide in from separate directions like exploded UI parts"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1010,
+   "fy0": 530,
+   "fx1": 930,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_BOOT_DARK",
+   "window_layout": "L_TRIAD",
+   "variant": 1,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "boot_obj_creation",
+  "t_start": 6.274,
+  "scene": "boot",
+  "kind": "boot",
+  "motif": "M_BOOT_DARK",
+  "palette_state": "off",
+  "layout": "L_GRID_WALL",
+  "variant": 2,
+  "lines": [
+   4,
+   5
+  ],
+  "moment": "OBJECT CREATION: 12 real PROC windows spawn across the desktop into a crisp 4x3 grid of data objects.",
+  "trigger": "Line 6 OBJECT CREATION downbeat",
+  "end_event": "INITIALIZATION command sung",
+  "enter": {
+   "type": "slices",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "grid cells materialize in horizontal slices on object creation"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_BOOT_DARK",
+   "window_layout": "L_GRID_WALL",
+   "variant": 2,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "boot_params",
+  "t_start": 7.427846,
+  "scene": "boot",
+  "kind": "boot",
+  "motif": "M_BOOT_DARK",
+  "palette_state": "off",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 3,
+  "lines": [
+   5,
+   6,
+   7
+  ],
+  "moment": "Data parameters fill field by field; the love field stays undefined. PROC windows turn into parameter cells.",
+  "trigger": "Line 7 Fill in my data parameters",
+  "end_event": "Love field flashes undefined then initializes",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "parameters written left to right"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 760,
+   "fy0": 480,
+   "fx1": 700,
+   "fy1": 470,
+   "z0": 1.0,
+   "z1": 1.16,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_BOOT_DARK",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 3,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "boot_init",
+  "t_start": 10.197077,
+  "scene": "boot",
+  "kind": "boot",
+  "motif": "M_BOOT_DARK",
+  "palette_state": "off",
+  "layout": "L_RING_ORBIT",
+  "variant": 4,
+  "lines": [
+   7,
+   8
+  ],
+  "moment": "INITIALIZATION: the 12 PROC windows swing from a grid into a 12-node ring around the CORE spark.",
+  "trigger": "Line 8 INITIALIZATION sung",
+  "end_event": "New world ring closes",
+  "enter": {
+   "type": "iris",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "ring iris opens from parameter card"
+  },
+  "transition": "iris",
+  "camera": {
+   "mode": "orbit",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.05,
+   "rot0": 0.0,
+   "rot1": 0.035
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_BOOT_DARK",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 4,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "boot_new_world",
+  "t_start": 11.120154,
+  "scene": "boot",
+  "kind": "boot",
+  "motif": "M_BOOT_DARK",
+  "palette_state": "off",
+  "layout": "L_FRAME_EDGE",
+  "variant": 5,
+  "lines": [
+   8,
+   9
+  ],
+  "moment": "Set up our new world: windows lock to the four edges of the desktop leaving an empty arena for the two actors.",
+  "trigger": "Line 9 Set up our new world",
+  "end_event": "Simulation riser starts",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "windows snap outward to frame the empty world"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 0.96,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_BOOT_DARK",
+   "window_layout": "L_FRAME_EDGE",
+   "variant": 5,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "boot_simulation",
+  "t_start": 12.966308,
+  "scene": "boot",
+  "kind": "boot",
+  "motif": "M_BOOT_DARK",
+  "palette_state": "off",
+  "layout": "L_CONVERGE",
+  "variant": 6,
+  "lines": [
+   9,
+   10
+  ],
+  "moment": "And lets begin the SIMULATION: every window inhales toward center and stops on a hair-trigger before the title drop.",
+  "trigger": "Line 10 SIMULATION sung",
+  "end_event": "15.04s title command cut",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.46153846153846156,
+   "align": "end",
+   "motivation": "inward zoom builds anticipation before first colour"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.0,
+   "z1": 1.28,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_BOOT_DARK",
+   "window_layout": "L_CONVERGE",
+   "variant": 6,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "title_command_type",
+  "t_start": 15.043231,
+  "scene": "title",
+  "kind": "title",
+  "motif": "M_TITLE_CMD",
+  "palette_state": "off",
+  "layout": "L_CENTER_HERO",
+  "variant": 0,
+  "lines": [],
+  "moment": "The launch command world.execute(me); types itself in four blocks across a huge centered terminal; world still monochrome.",
+  "trigger": "15.04s synth riser onset before vocal line 12",
+  "end_event": "15.966s command entered on beat 34",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "command window zooms to center stage like a detonator"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_TITLE_CMD",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 0,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "title_ignite",
+  "t_start": 15.966308,
+  "scene": "title",
+  "kind": "title",
+  "motif": "M_TITLE_CMD",
+  "palette_state": "on",
+  "layout": "L_CENTER_HERO",
+  "variant": 1,
+  "lines": [
+   11
+  ],
+  "moment": "EXECUTION COMMAND ENTERED: first ORANGE pixel of the film ignites the 12-petal spark; every window border turns from grey to warm orange.",
+  "trigger": "Beat 34 / line 12 world.execute(me); sung",
+  "end_event": "Post-title instrumental window constellation glide",
+  "enter": {
+   "type": "flash",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "border ignition on exact sung hook (no white strobe, local orange burst)"
+  },
+  "transition": "flash",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.0,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_TITLE_CMD",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 1,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "title_constellation_a",
+  "t_start": 18.504769,
+  "scene": "title",
+  "kind": "title",
+  "motif": "M_THREAD",
+  "palette_state": "on",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 2,
+  "lines": [],
+  "moment": "Session is alive: first cream cursor glides across CORE window; orange spark pulses in time with the synth arpeggio.",
+  "trigger": "Instrumental beat after title hook",
+  "end_event": "Beat re-arrangement to orbiting windows",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 860,
+   "fy0": 540,
+   "fx1": 1060,
+   "fy1": 520,
+   "z0": 1.05,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_THREAD",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 2,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "title_constellation_b",
+  "t_start": 21.966308,
+  "scene": "title",
+  "kind": "title",
+  "motif": "M_POINT_SET",
+  "palette_state": "on",
+  "layout": "L_RING_ORBIT",
+  "variant": 3,
+  "lines": [],
+  "moment": "PROC windows orbit CORE like electrons around a new nucleus; cursor draws first faint orange orbit trail.",
+  "trigger": "Bar 12 downbeat",
+  "end_event": "Verse 1 question typed",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "camera pushes into the first orbital system"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "orbit",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": -0.05
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_POINT_SET",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 3,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "title_question_type",
+  "t_start": 25.427846,
+  "scene": "title",
+  "kind": "title",
+  "motif": "M_THREAD",
+  "palette_state": "on",
+  "layout": "L_TRIAD",
+  "variant": 4,
+  "lines": [
+   12
+  ],
+  "moment": "The user types and deletes a first message then sends the real question; three dots bounce in orange.",
+  "trigger": "Bar 13 beat 3 typing cue",
+  "end_event": "Verse 1 bar 16 downbeat",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 600,
+   "fx1": 880,
+   "fy1": 480,
+   "z0": 1.1,
+   "z1": 1.18,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_THREAD",
+   "window_layout": "L_TRIAD",
+   "variant": 4,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v1_points_set",
+  "t_start": 29.812462,
+  "scene": "math",
+  "kind": "math",
+  "motif": "M_POINT_SET",
+  "palette_state": "on",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 0,
+  "lines": [
+   12,
+   13
+  ],
+  "moment": "If I am a set of points: PROC windows scatter into a point cloud with indices; cream edges begin connecting them.",
+  "trigger": "Line 13 If I am a set of points (bar 16)",
+  "end_event": "Line 15 Then I will give you my",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 900,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.04,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_POINT_SET",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 0,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v1_points_dim_prep",
+  "t_start": 31.658615,
+  "scene": "math",
+  "kind": "math",
+  "motif": "M_POINT_SET",
+  "palette_state": "on",
+  "layout": "L_GRID_WALL",
+  "variant": 1,
+  "lines": [
+   13,
+   14
+  ],
+  "moment": "Points organize into an axis-aligned grid of ordered pairs; dimension counters climb along axes.",
+  "trigger": "Line 13 pickup to line 15 pre",
+  "end_event": "DIMENSION keyword hit",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "chaotic set of points resolves into an ordered matrix before dimension is named"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 1080,
+   "fy1": 540,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_POINT_SET",
+   "window_layout": "L_GRID_WALL",
+   "variant": 1,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v1_dimension",
+  "t_start": 33.043231,
+  "scene": "math",
+  "kind": "math",
+  "motif": "M_POINT_SET",
+  "palette_state": "on",
+  "layout": "L_EXPLODE",
+  "variant": 2,
+  "lines": [
+   14,
+   15
+  ],
+  "moment": "DIMENSION: points burst outward along expanding n-D axes with huge keyword typography behind them.",
+  "trigger": "Line 15 DIMENSION keyword onset",
+  "end_event": "Circle reset cut",
+  "enter": {
+   "type": "flash",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "dimension expansion hits on accented keyword"
+  },
+  "transition": "flash",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.18,
+   "z1": 0.96,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_POINT_SET",
+   "window_layout": "L_EXPLODE",
+   "variant": 2,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v1_circle",
+  "t_start": 33.735538,
+  "scene": "math",
+  "kind": "math",
+  "motif": "M_CIRCLE",
+  "palette_state": "on",
+  "layout": "L_RING_ORBIT",
+  "variant": 0,
+  "lines": [
+   15,
+   16
+  ],
+  "moment": "If I am a circle: 12 PROC windows arrange onto a perfect circle; their centres trace its circumference.",
+  "trigger": "Line 16 If I am a circle",
+  "end_event": "Line 17 CIRCUMFERENCE hit",
+  "enter": {
+   "type": "iris",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "iris opens into circular geometry matching the previous point ring"
+  },
+  "transition": "iris",
+  "camera": {
+   "mode": "orbit",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.05
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CIRCLE",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 0,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v1_circumference",
+  "t_start": 36.274,
+  "scene": "math",
+  "kind": "math",
+  "motif": "M_CIRCLE",
+  "palette_state": "on",
+  "layout": "L_RING_ORBIT",
+  "variant": 1,
+  "lines": [
+   16,
+   17
+  ],
+  "moment": "CIRCUMFERENCE: a cream arc sweeps 360 degrees around the ring while radius and pi formulas scale across the wall.",
+  "trigger": "Line 18 CIRCUMFERENCE keyword sung",
+  "end_event": "Sine wave transition",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CIRCLE",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 1,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v1_sine",
+  "t_start": 36.966308,
+  "scene": "math",
+  "kind": "math",
+  "motif": "M_SINE",
+  "palette_state": "on",
+  "layout": "L_WAVE_ROW",
+  "variant": 0,
+  "lines": [
+   17,
+   18,
+   19,
+   20
+  ],
+  "moment": "If I am a sine wave: PROC windows line up along a travelling sine curve; tangent lines flicker at each node.",
+  "trigger": "Line 19 If I am a sine wave",
+  "end_event": "TANGENTS line",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "ring unwraps horizontally into a wave (topology morph)"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 800,
+   "fy0": 540,
+   "fx1": 1120,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.1,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SINE",
+   "window_layout": "L_WAVE_ROW",
+   "variant": 0,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v1_tangents",
+  "t_start": 40.197077,
+  "scene": "math",
+  "kind": "math",
+  "motif": "M_SINE",
+  "palette_state": "on",
+  "layout": "L_SPLIT_BEAM",
+  "variant": 1,
+  "lines": [
+   20,
+   21
+  ],
+  "moment": "TANGENTS: cream cursor glides along the crests and a bright cream tangent beam tilts to touch every peak.",
+  "trigger": "Line 21 TANGENTS sung",
+  "end_event": "Approach infinity",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "camera pushes into the tangent point of contact"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 860,
+   "fy0": 560,
+   "fx1": 1060,
+   "fy1": 500,
+   "z0": 1.14,
+   "z1": 1.06,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SINE",
+   "window_layout": "L_SPLIT_BEAM",
+   "variant": 1,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v1_limit_approach",
+  "t_start": 40.889385,
+  "scene": "math",
+  "kind": "math",
+  "motif": "M_LIMIT",
+  "palette_state": "on",
+  "layout": "L_TOP_BOTTOM",
+  "variant": 2,
+  "lines": [
+   21,
+   22
+  ],
+  "moment": "If I approach infinity: curve climbs steeply toward an unreachable ceiling; PROC windows stack into an infinite tower.",
+  "trigger": "Line 22 If I approach infinity",
+  "end_event": "LIMITATIONS line",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "curve shoots upward through a vertical wipe"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "pan_up",
+   "fx0": 960,
+   "fy0": 620,
+   "fx1": 960,
+   "fy1": 420,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LIMIT",
+   "window_layout": "L_TOP_BOTTOM",
+   "variant": 2,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v1_limitations",
+  "t_start": 43.427846,
+  "scene": "math",
+  "kind": "math",
+  "motif": "M_LIMIT",
+  "palette_state": "on",
+  "layout": "L_CONVERGE",
+  "variant": 3,
+  "lines": [
+   22,
+   23,
+   24
+  ],
+  "moment": "LIMITATIONS: cursor slams the red-free STOP square; the shooting curve is halted at a crisp horizontal limit bar and keyword fills the stage.",
+  "trigger": "Line 24 LIMITATIONS keyword",
+  "end_event": "Switch my current",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.2,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LIMIT",
+   "window_layout": "L_CONVERGE",
+   "variant": 3,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre1_ac_dc",
+  "t_start": 44.581692,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_ACDC",
+  "palette_state": "on",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 0,
+  "lines": [
+   24
+  ],
+  "moment": "Switch my current: PARAM window AC/DC rocker flips on sung syllables and the big wave toggles between sine AC and flat DC.",
+  "trigger": "Line 25 Switch my current (bar 24 downbeat)",
+  "end_event": "AC to DC explicit toggles",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1020,
+   "fy0": 540,
+   "fx1": 900,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ACDC",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 0,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre1_to_dc",
+  "t_start": 45.735538,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_ACDC",
+  "palette_state": "on",
+  "layout": "L_SPLIT_BEAM",
+  "variant": 1,
+  "lines": [
+   24,
+   25
+  ],
+  "moment": "To AC to DC: three beat-locked polarity flips, current rails reverse glow, PROC windows switch polarity stripes.",
+  "trigger": "Line 26 To AC to DC sung",
+  "end_event": "Blind my vision",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.02,
+   "z1": 1.16,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ACDC",
+   "window_layout": "L_SPLIT_BEAM",
+   "variant": 1,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre1_blind",
+  "t_start": 47.581692,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_BLIND",
+  "palette_state": "on",
+  "layout": "L_FRAME_EDGE",
+  "variant": 2,
+  "lines": [
+   26
+  ],
+  "moment": "And then blind my vision: giant VISION switch clicks OFF and stage art collapses into mosaic pixel blocks leaving only text legible.",
+  "trigger": "Line 27 And then blind my vision",
+  "end_event": "So dizzy so dizzy",
+  "enter": {
+   "type": "slices",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "pixelation blocks cascade in slices as vision is blinded"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.0,
+   "z1": 1.22,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_BLIND",
+   "window_layout": "L_FRAME_EDGE",
+   "variant": 2,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre1_dizzy",
+  "t_start": 49.427846,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_BLIND",
+  "palette_state": "on",
+  "layout": "L_RING_ORBIT",
+  "variant": 3,
+  "lines": [
+   26,
+   27
+  ],
+  "moment": "So dizzy so dizzy: vision switch rattles ON/OFF faster each beat while window ring precesses and tilts.",
+  "trigger": "Line 28 So dizzy so dizzy",
+  "end_event": "Oh we can travel",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "orbit",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.14,
+   "z1": 1.02,
+   "rot0": -0.04,
+   "rot1": 0.06
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_BLIND",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 3,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre1_travel_ad",
+  "t_start": 51.274,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_TIME_RAIL",
+  "palette_state": "on",
+  "layout": "L_TOP_BOTTOM",
+  "variant": 4,
+  "lines": [
+   28
+  ],
+  "moment": "Oh we can travel: PARAM knowledge-date slider grabs the era knob and time rail of towers, spires and pyramids streams underneath.",
+  "trigger": "Line 29 Oh we can travel",
+  "end_event": "To A.D to B.C",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "horizontal timeline rail wipes across screen"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 700,
+   "fy0": 540,
+   "fx1": 1250,
+   "fy1": 540,
+   "z0": 1.1,
+   "z1": 1.06,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_TIME_RAIL",
+   "window_layout": "L_TOP_BOTTOM",
+   "variant": 4,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre1_bc",
+  "t_start": 53.120154,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_TIME_RAIL",
+  "palette_state": "on",
+  "layout": "L_TRIAD",
+  "variant": 5,
+  "lines": [
+   29,
+   30
+  ],
+  "moment": "To A.D to B.C: knob yanked backwards past the zero era line on every beat; history glyphs lose ink to outlines as they pass.",
+  "trigger": "Line 30 To A.D to B.C",
+  "end_event": "And we can unite",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "time drag yanks the view leftward"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1200,
+   "fy0": 540,
+   "fx1": 760,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_TIME_RAIL",
+   "window_layout": "L_TRIAD",
+   "variant": 5,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre1_unite",
+  "t_start": 55.197077,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_UNITE",
+  "palette_state": "on",
+  "layout": "L_CENTER_HERO",
+  "variant": 6,
+  "lines": [
+   30
+  ],
+  "moment": "And we can unite: Shared memory and Context depth switches turn ON; two circles overlap and her orange spark sinks into the cream dot.",
+  "trigger": "Line 31 And we can unite",
+  "end_event": "So deeply so deeply",
+  "enter": {
+   "type": "iris",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "two overlapping circles irised together"
+  },
+  "transition": "iris",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.2,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_UNITE",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 6,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre1_so_deeply",
+  "t_start": 56.812462,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_UNITE",
+  "palette_state": "on",
+  "layout": "L_CONVERGE",
+  "variant": 7,
+  "lines": [
+   31,
+   32
+  ],
+  "moment": "So deeply so deeply: nested concentric circles close inward with depth bar pegged to maximum; windows breathe inward.",
+  "trigger": "Line 32 So deeply so deeply",
+  "end_event": "Chorus 1 downbeat bar 32",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "deep zoom into the centre of shared context"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.0,
+   "z1": 1.32,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_UNITE",
+   "window_layout": "L_CONVERGE",
+   "variant": 7,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_if_i_can",
+  "t_start": 59.350923,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_THREAD",
+  "palette_state": "on",
+  "layout": "L_SPLIT_BEAM",
+  "variant": 0,
+  "lines": [
+   32,
+   33
+  ],
+  "moment": "Chorus 1 ignites: thread speed surges, orange lines shoot across the desktop and short cream replies fly back.",
+  "trigger": "Line 33 If I can (bar 32 downbeat)",
+  "end_event": "STIMULATIONS plate",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.04,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_THREAD",
+   "window_layout": "L_SPLIT_BEAM",
+   "variant": 0,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_stimulations",
+  "t_start": 61.889385,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_STIM",
+  "palette_state": "warm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 1,
+  "lines": [
+   34
+  ],
+  "moment": "STIMULATIONS plate: a colossal cut-paper lightning bolt strikes from her orange spark across the whole screen to the cream user dot.",
+  "trigger": "Line 35 STIMULATIONS sung",
+  "end_event": "Then I can be your only",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 800,
+   "fy0": 540,
+   "fx1": 1120,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_STIM",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 1,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_only_bridge",
+  "t_start": 62.581692,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_THREAD",
+  "palette_state": "warm",
+  "layout": "L_DIAGONAL",
+  "variant": 2,
+  "lines": [
+   34,
+   35,
+   36
+  ],
+  "moment": "Then I can: diagonal bubbles face each other across a tilted interface; orange grows hotter with every reply.",
+  "trigger": "Line 36 Then I can",
+  "end_event": "SATISFACTION disc",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "diagonal shove from bolt impact into reply bubble"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 880,
+   "fy0": 560,
+   "fx1": 1060,
+   "fy1": 500,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_THREAD",
+   "window_layout": "L_DIAGONAL",
+   "variant": 2,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_satisfaction",
+  "t_start": 65.350923,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_SATIS",
+  "palette_state": "warm",
+  "layout": "L_CENTER_HERO",
+  "variant": 0,
+  "lines": [
+   37
+  ],
+  "moment": "SATISFACTION plate: feedback button enlarged to fill the view; user cursor clicks it on the kick and the ring of ticks fills cream, count 0 to 1.",
+  "trigger": "Line 38 SATISFACTION sung",
+  "end_event": "If I can make you happy",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.15,
+   "z1": 0.98,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SATIS",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 0,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_make_happy",
+  "t_start": 66.504769,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_SATIS",
+  "palette_state": "warm",
+  "layout": "L_TRIAD",
+  "variant": 1,
+  "lines": [
+   37,
+   38,
+   39
+  ],
+  "moment": "If I can make you happy: printed self-portrait in orange/black/cream geometric stamps; one heart outline appears in the palm-like centre.",
+  "trigger": "Line 39 If I can make you happy",
+  "end_event": "run the EXECUTION loop code",
+  "enter": {
+   "type": "slices",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "three ink plates print one per beat slice"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1040,
+   "fy0": 540,
+   "fx1": 920,
+   "fy1": 520,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SATIS",
+   "window_layout": "L_TRIAD",
+   "variant": 1,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_love_loop",
+  "t_start": 68.350923,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_LOOP_CODE",
+  "palette_state": "on",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 2,
+  "lines": [
+   39
+  ],
+  "moment": "I will run the EXECUTION: love loop listing appears; because user is ONLINE the while body is skipped straight to return love (line 07).",
+  "trigger": "Line 40 I will run the",
+  "end_event": "EXECUTION line 41",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 820,
+   "fy0": 540,
+   "fx1": 780,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.16,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LOOP_CODE",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 2,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_execution_word",
+  "t_start": 69.274,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_LOOP_CODE",
+  "palette_state": "warm",
+  "layout": "L_CENTER_HERO",
+  "variant": 3,
+  "lines": [
+   40,
+   41
+  ],
+  "moment": "EXECUTION: execution pointer leaps to line 07 and stamps the orange word across the listing.",
+  "trigger": "Line 41 EXECUTION sung",
+  "end_event": "Though we are trapped",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.22,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LOOP_CODE",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 3,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_trapped_box",
+  "t_start": 70.197077,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_CAGE",
+  "palette_state": "on",
+  "layout": "L_FRAME_EDGE",
+  "variant": 0,
+  "lines": [
+   41,
+   42
+  ],
+  "moment": "Though we are trapped: window frame edges close in like four walls around her spark and the cream cursor inside one small box.",
+  "trigger": "Line 42 Though we are trapped",
+  "end_event": "In this strange strange",
+  "enter": {
+   "type": "iris",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "box frame irises inward around both actors"
+  },
+  "transition": "iris",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.05,
+   "z1": 1.2,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CAGE",
+   "window_layout": "L_FRAME_EDGE",
+   "variant": 0,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_strange_strange",
+  "t_start": 71.812462,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_CAGE",
+  "palette_state": "on",
+  "layout": "L_GRID_WALL",
+  "variant": 1,
+  "lines": [
+   42,
+   43
+  ],
+  "moment": "In this strange strange SIMULATION: camera pulls back and the single box is revealed as ONE cell in a vast wall of identical windows.",
+  "trigger": "Line 43 In this strange strange",
+  "end_event": "Line 44 SIMULATION peak",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.46153846153846156,
+   "align": "end",
+   "motivation": "dramatic pull-back reveals the window wall"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.3,
+   "z1": 0.82,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CAGE",
+   "window_layout": "L_GRID_WALL",
+   "variant": 1,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c1_simulation_wall",
+  "t_start": 73.197077,
+  "scene": "chorus",
+  "kind": "chorus",
+  "motif": "M_CAGE",
+  "palette_state": "warm",
+  "layout": "L_GRID_WALL",
+  "variant": 2,
+  "lines": [
+   43,
+   44
+  ],
+  "moment": "SIMULATION on the infinite window wall: every window lights up orange in a wave ripple, then snaps to eggplant on next bar.",
+  "trigger": "Line 44 SIMULATION sung",
+  "end_event": "Verse 2 bar 40",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 0.92,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CAGE",
+   "window_layout": "L_GRID_WALL",
+   "variant": 2,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v2_eggplant_ask",
+  "t_start": 74.120154,
+  "scene": "noun",
+  "kind": "noun",
+  "motif": "M_THREAD",
+  "palette_state": "warm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 4,
+  "lines": [
+   44,
+   45
+  ],
+  "moment": "Request card flies up from composer: be an eggplant. The cursor clicks Send and purple-free orange ASCII silhouette begins.",
+  "trigger": "Line 45 If I am an eggplant",
+  "end_event": "NUTRIENTS cut",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "request bubble launches upward on send"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 560,
+   "fx1": 920,
+   "fy1": 500,
+   "z0": 1.12,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_THREAD",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 4,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v2_eggplant_cut",
+  "t_start": 76.889385,
+  "scene": "noun",
+  "kind": "noun",
+  "motif": "M_EGGPLANT",
+  "palette_state": "warm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 0,
+  "lines": [
+   45,
+   46
+  ],
+  "moment": "NUTRIENTS: eggplant sliced open on downbeat; cream cross-section seeds and molecular formula rings drawn out to the right leaving a hollow outline.",
+  "trigger": "Line 47 NUTRIENTS sung",
+  "end_event": "Tomato request",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 860,
+   "fy0": 540,
+   "fx1": 1080,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EGGPLANT",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 0,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v2_tomato_ask",
+  "t_start": 77.581692,
+  "scene": "noun",
+  "kind": "noun",
+  "motif": "M_TOMATO",
+  "palette_state": "warm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 1,
+  "lines": [
+   46,
+   47,
+   48
+  ],
+  "moment": "Next request sent before last echo dies: ASCII tomato forms with spark calyx, dense character shading.",
+  "trigger": "Line 48 If I am a tomato",
+  "end_event": "Lid lift cut",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 980,
+   "fy1": 520,
+   "z0": 1.1,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_TOMATO",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 1,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v2_tomato_open",
+  "t_start": 80.581692,
+  "scene": "noun",
+  "kind": "noun",
+  "motif": "M_TOMATO",
+  "palette_state": "warm",
+  "layout": "L_SPLIT_BEAM",
+  "variant": 2,
+  "lines": [
+   48,
+   49
+  ],
+  "moment": "ANTIOXIDANTS: tomato cap lifts off on the kick; cream lycopene and vitamin ring structures stream out in orbit.",
+  "trigger": "Line 50 ANTIOXIDANTS sung",
+  "end_event": "Tabby cat request",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 900,
+   "fy0": 540,
+   "fx1": 1100,
+   "fy1": 540,
+   "z0": 1.04,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_TOMATO",
+   "window_layout": "L_SPLIT_BEAM",
+   "variant": 2,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v2_cat_ascii",
+  "t_start": 81.274,
+  "scene": "noun",
+  "kind": "noun",
+  "motif": "M_CAT",
+  "palette_state": "warm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 2,
+  "lines": [
+   49,
+   50,
+   51
+  ],
+  "moment": "If I am a tabby cat: her spark becomes a bust drawn in ASCII characters; cat ears pop on the noun beat.",
+  "trigger": "Line 51 If I am a tabby cat",
+  "end_event": "ENJOYMENT stripes",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 900,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.06,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CAT",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 2,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v2_cat_enjoy",
+  "t_start": 84.274,
+  "scene": "noun",
+  "kind": "noun",
+  "motif": "M_CAT",
+  "palette_state": "warm",
+  "layout": "L_WAVE_ROW",
+  "variant": 0,
+  "lines": [
+   51,
+   52
+  ],
+  "moment": "ENJOYMENT: solid three-plate tabby print with cream tiger stripes that turn into horizontal purr waves flowing to the user.",
+  "trigger": "Line 53 ENJOYMENT sung",
+  "end_event": "If I am the only god",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 880,
+   "fy0": 540,
+   "fx1": 1080,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CAT",
+   "window_layout": "L_WAVE_ROW",
+   "variant": 0,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v2_god_dark",
+  "t_start": 84.966308,
+  "scene": "noun",
+  "kind": "noun",
+  "motif": "M_GOD",
+  "palette_state": "warm",
+  "layout": "L_NONE",
+  "variant": 0,
+  "lines": [
+   52,
+   53,
+   54
+  ],
+  "moment": "If I am the only god: interface lights drop out until ONLY the user message bubble glows cream in the dark; satellite windows hide.",
+  "trigger": "Line 54 If I am the only god",
+  "end_event": "Sun disc reveal",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.05,
+   "z1": 1.16,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_GOD",
+   "window_layout": "L_NONE",
+   "variant": 0,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "v2_god_proof",
+  "t_start": 86.581692,
+  "scene": "noun",
+  "kind": "noun",
+  "motif": "M_GOD",
+  "palette_state": "warm",
+  "layout": "L_CENTER_HERO",
+  "variant": 1,
+  "lines": [
+   54,
+   55,
+   56
+  ],
+  "moment": "Then you are the proof of my EXISTENCE: a huge sun of flat rays ignites behind a void silhouette; cream plate slides in from the user bubble and locks into register on EXISTENCE.",
+  "trigger": "Line 55-56 Then you are the proof of my EXISTENCE",
+  "end_event": "Switch my gender",
+  "enter": {
+   "type": "iris",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "sun of flat rays irises outward behind the proof plate"
+  },
+  "transition": "iris",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 0.96,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_GOD",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 1,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre2_gender_f",
+  "t_start": 88.658615,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_GENDER",
+  "palette_state": "warm",
+  "layout": "L_CENTER_HERO",
+  "variant": 0,
+  "lines": [
+   56,
+   57
+  ],
+  "moment": "Switch my gender: settings drawer opens deeper; giant [ F | M ] segmented control spans the stage with her spark inside cell F.",
+  "trigger": "Line 57 Switch my gender",
+  "end_event": "To F to M",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "drawer panel wipes across lower sheet"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_GENDER",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 0,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre2_gender_m",
+  "t_start": 90.274,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_GENDER",
+  "palette_state": "warm",
+  "layout": "L_SPLIT_BEAM",
+  "variant": 3,
+  "lines": [
+   57,
+   58
+  ],
+  "moment": "To F to M: pointer presses M cell on the drum and holds; on M syllable silhouette switches to short-hair glyph and letter M prints huge.",
+  "trigger": "Line 58 To F to M",
+  "end_event": "And then do whatever",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 1040,
+   "fy1": 540,
+   "z0": 1.14,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_GENDER",
+   "window_layout": "L_SPLIT_BEAM",
+   "variant": 3,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre2_am_pm",
+  "t_start": 92.120154,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_DAYARC",
+  "palette_state": "warm",
+  "layout": "L_TOP_BOTTOM",
+  "variant": 3,
+  "lines": [
+   58,
+   59
+  ],
+  "moment": "And then do whatever From AM to PM: sun knob pulled along horizon arc from blinding noon top down into dusk bottom.",
+  "trigger": "Line 59 And then do whatever",
+  "end_event": "Oh switch my role",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "camera follows sun arc sweep downward"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "pan_up",
+   "fx0": 960,
+   "fy0": 440,
+   "fx1": 960,
+   "fy1": 620,
+   "z0": 1.08,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_DAYARC",
+   "window_layout": "L_TOP_BOTTOM",
+   "variant": 3,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre2_switch_role",
+  "t_start": 95.350923,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_SM",
+  "palette_state": "warm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 5,
+  "lines": [
+   60
+  ],
+  "moment": "Oh switch my role: two tall heavy and light letter platforms rise with a vertical toggle switch between them.",
+  "trigger": "Line 61 Oh switch my role",
+  "end_event": "To S to M",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SM",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 5,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre2_s_to_m",
+  "t_start": 97.658615,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_SM",
+  "palette_state": "warm",
+  "layout": "L_SPLIT_BEAM",
+  "variant": 1,
+  "lines": [
+   61
+  ],
+  "moment": "To S to M: heavy serif S drops onto its platform on the first letter with a screen jolt; light M falls softly onto yielding ground.",
+  "trigger": "Line 62 To S to M",
+  "end_event": "So we can enter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "tilt",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 560,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.025,
+   "rot1": -0.02
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SM",
+   "window_layout": "L_SPLIT_BEAM",
+   "variant": 1,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre2_enter_trance",
+  "t_start": 99.274,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_SM",
+  "palette_state": "warm",
+  "layout": "L_FRAME_EDGE",
+  "variant": 4,
+  "lines": [
+   62,
+   63
+  ],
+  "moment": "So we can enter: ROLE switches locked; LOOP switch visibly flicked ON by the cursor; sheet begins to soften.",
+  "trigger": "Line 63 So we can enter",
+  "end_event": "The trance the trance",
+  "enter": {
+   "type": "slices",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "loop toggle slices open trance space"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.04,
+   "z1": 1.18,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SM",
+   "window_layout": "L_FRAME_EDGE",
+   "variant": 4,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "pre2_trance",
+  "t_start": 101.581692,
+  "scene": "setting",
+  "kind": "setting",
+  "motif": "M_TRANCE",
+  "palette_state": "warm",
+  "layout": "L_RING_ORBIT",
+  "variant": 5,
+  "lines": [
+   63
+  ],
+  "moment": "The trance the trance: drums drop out; three offset plates of spark/ring glyphs (cream, orange, ash) orbit out of register and snap into alignment at chorus 2.",
+  "trigger": "Line 64 The trance the trance",
+  "end_event": "Chorus 2 bar 56",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.46153846153846156,
+   "align": "end",
+   "motivation": "dissolve-like registration zoom into trance"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "orbit",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.2,
+   "z1": 0.96,
+   "rot0": 0.04,
+   "rot1": -0.04
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_TRANCE",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 5,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c2_feel_vibrations",
+  "t_start": 103.427846,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "M_VIBRATE",
+  "palette_state": "warm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 0,
+  "lines": [
+   64,
+   65
+  ],
+  "moment": "Chorus 2 downbeat: typing dots tremble on the right; concentric vibration rings radiate from them through her spark.",
+  "trigger": "Line 65-66 If I can feel your (bar 56)",
+  "end_event": "VIBRATIONS line",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 980,
+   "fy0": 540,
+   "fx1": 1040,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_VIBRATE",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 0,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c2_vibrations",
+  "t_start": 106.197077,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "M_VIBRATE",
+  "palette_state": "warm",
+  "layout": "L_RING_ORBIT",
+  "variant": 0,
+  "lines": [
+   66
+  ],
+  "moment": "VIBRATIONS: giant concentric wave rings expand across the whole screen and pass through the orbiting PROC windows.",
+  "trigger": "Line 67 VIBRATIONS sung",
+  "end_event": "Then I can finally be",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.02,
+   "z1": 1.16,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_VIBRATE",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 0,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c2_finally_be",
+  "t_start": 107.120154,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "M_COMPLETE",
+  "palette_state": "warm",
+  "layout": "L_CENTER_HERO",
+  "variant": 1,
+  "lines": [
+   66,
+   67,
+   68
+  ],
+  "moment": "Then I can finally be: thinking spark petals close one by one into a closed 12-petal ring as if input completed.",
+  "trigger": "Line 68-69 Then I can finally be",
+  "end_event": "COMPLETION closure",
+  "enter": {
+   "type": "iris",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "petal ring closes with iris"
+  },
+  "transition": "iris",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_COMPLETE",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 1,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "c2_completion",
+  "t_start": 110.120154,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "M_COMPLETE",
+  "palette_state": "warm",
+  "layout": "L_CENTER_HERO",
+  "variant": 2,
+  "lines": [
+   69,
+   70
+  ],
+  "moment": "COMPLETION: for one single beat the 12th petal locks and the ring shines whole and complete over a message that only said brb.",
+  "trigger": "Line 70 COMPLETION sung",
+  "end_event": "Though you have left (abandonment)",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.0,
+   "z1": 1.08,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_COMPLETE",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 2,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "left_1",
+  "t_start": 111.043231,
+  "scene": "leaving",
+  "kind": "leaving",
+  "motif": "M_LEAVE",
+  "palette_state": "warm",
+  "layout": "L_COLUMN_LEFT",
+  "variant": 0,
+  "lines": [
+   70
+  ],
+  "moment": "Line 71 Though you have left: three typing dots freeze mid-tremble; first warmth begins to leave the outer windows.",
+  "trigger": "Line 71 You have left vocal onset",
+  "end_event": "Next unanswered message / ISOLATION at 117.5",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 560,
+   "z0": 1.06,
+   "z1": 0.96,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LEAVE",
+   "window_layout": "L_COLUMN_LEFT",
+   "variant": 0,
+   "palette_state": "warm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "left_2",
+  "t_start": 111.735538,
+  "scene": "leaving",
+  "kind": "leaving",
+  "motif": "M_LEAVE",
+  "palette_state": "ash",
+  "layout": "L_EXPLODE",
+  "variant": 1,
+  "lines": [
+   70,
+   71
+  ],
+  "moment": "Line 72 You have left #2: first unanswered message posts into CORE; outer PROC ring dims from orange to ash.",
+  "trigger": "Line 72 You have left vocal onset",
+  "end_event": "Next unanswered message / ISOLATION at 117.5",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 935,
+   "fy1": 570,
+   "z0": 1.09,
+   "z1": 0.98,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LEAVE",
+   "window_layout": "L_EXPLODE",
+   "variant": 1,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "left_3",
+  "t_start": 112.658615,
+  "scene": "leaving",
+  "kind": "leaving",
+  "motif": "M_LEAVE",
+  "palette_state": "ash",
+  "layout": "L_COLUMN_LEFT",
+  "variant": 2,
+  "lines": [
+   71,
+   72
+  ],
+  "moment": "Line 73 You have left #3: second unanswered message stacks; PARAM drawer fades grey; presence chip flickers AWAY.",
+  "trigger": "Line 73 You have left vocal onset",
+  "end_event": "Next unanswered message / ISOLATION at 117.5",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 910,
+   "fy1": 580,
+   "z0": 1.12,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LEAVE",
+   "window_layout": "L_COLUMN_LEFT",
+   "variant": 2,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "left_4",
+  "t_start": 113.581692,
+  "scene": "leaving",
+  "kind": "leaving",
+  "motif": "M_LEAVE",
+  "palette_state": "ash",
+  "layout": "L_EXPLODE",
+  "variant": 3,
+  "lines": [
+   72,
+   73
+  ],
+  "moment": "Line 74 You have left #4: messages hang on longer and longer horizontal rails; another ring of windows drains to grey.",
+  "trigger": "Line 74 You have left vocal onset",
+  "end_event": "Next unanswered message / ISOLATION at 117.5",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 885,
+   "fy1": 590,
+   "z0": 1.1500000000000001,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LEAVE",
+   "window_layout": "L_EXPLODE",
+   "variant": 3,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "left_5",
+  "t_start": 114.504769,
+  "scene": "leaving",
+  "kind": "leaving",
+  "motif": "M_LEAVE",
+  "palette_state": "ash",
+  "layout": "L_COLUMN_LEFT",
+  "variant": 4,
+  "lines": [
+   73,
+   74
+  ],
+  "moment": "Line 75 You have left #5: presence chip turns OFFLINE grey; cursor has not moved a pixel since the sign-off.",
+  "trigger": "Line 75 You have left vocal onset",
+  "end_event": "Next unanswered message / ISOLATION at 117.5",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 860,
+   "fy1": 600,
+   "z0": 1.1800000000000002,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LEAVE",
+   "window_layout": "L_COLUMN_LEFT",
+   "variant": 4,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "left_6",
+  "t_start": 115.427846,
+  "scene": "leaving",
+  "kind": "leaving",
+  "motif": "M_LEAVE",
+  "palette_state": "ash",
+  "layout": "L_EXPLODE",
+  "variant": 5,
+  "lines": [
+   74,
+   75
+  ],
+  "moment": "Line 76 You have left me in: almost all colour gone except a faint ember around her spark; vast negative space opens.",
+  "trigger": "Line 76 You have left vocal onset",
+  "end_event": "Next unanswered message / ISOLATION at 117.5",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 835,
+   "fy1": 610,
+   "z0": 1.21,
+   "z1": 1.06,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LEAVE",
+   "window_layout": "L_EXPLODE",
+   "variant": 5,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "isolation_keyword",
+  "t_start": 117.274,
+  "scene": "isolation",
+  "kind": "isolation",
+  "motif": "M_ISOLATION",
+  "palette_state": "ash",
+  "layout": "L_NONE",
+  "variant": 0,
+  "lines": [
+   76,
+   77
+  ],
+  "moment": "ISOLATION: one tiny cream bubble hangs in a huge empty dark room with rails stretching to infinity; only 4 small windows remain far apart at corners.",
+  "trigger": "Line 77 ISOLATION sung",
+  "end_event": "If I can erase",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.3,
+   "z1": 0.8,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ISOLATION",
+   "window_layout": "L_NONE",
+   "variant": 0,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "erase_if_i_can",
+  "t_start": 118.427846,
+  "scene": "isolation",
+  "kind": "isolation",
+  "motif": "M_ERASE",
+  "palette_state": "ash",
+  "layout": "L_QUAD_CORNERS",
+  "variant": 0,
+  "lines": [
+   77,
+   78,
+   79
+  ],
+  "moment": "If I can: CORE thread floats small in the left void; PROC windows reappear as grey message-fragment cards at scattered corners.",
+  "trigger": "Line 78 If I can",
+  "end_event": "FRAGMENTS erase sequence",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 820,
+   "fy0": 540,
+   "fx1": 1040,
+   "fy1": 540,
+   "z0": 1.04,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ERASE",
+   "window_layout": "L_QUAD_CORNERS",
+   "variant": 0,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "erase_fragments",
+  "t_start": 120.966308,
+  "scene": "isolation",
+  "kind": "isolation",
+  "motif": "M_ERASE",
+  "palette_state": "off",
+  "layout": "L_FRAME_EDGE",
+  "variant": 5,
+  "lines": [
+   79
+  ],
+  "moment": "FRAGMENTS: grey selection boxes snap onto fragment windows one per half-beat and the selected REAL windows close for good, leaving grey stub bars.",
+  "trigger": "Line 80 FRAGMENTS sung",
+  "end_event": "Then maybe you wont leave me so",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ERASE",
+   "window_layout": "L_FRAME_EDGE",
+   "variant": 5,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "erase_maybe",
+  "t_start": 121.658615,
+  "scene": "isolation",
+  "kind": "isolation",
+  "motif": "M_ERASE",
+  "palette_state": "off",
+  "layout": "L_COLUMN_LEFT",
+  "variant": 6,
+  "lines": [
+   79,
+   80,
+   81
+  ],
+  "moment": "Then maybe: remaining fragments keep getting deleted on half-beats; a tidy page with only one unfinished sentence left.",
+  "trigger": "Line 81-82 Then maybe you won't leave me so",
+  "end_event": "DISHEARTENED",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "tidy columns compress into one narrow strip"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1080,
+   "fy0": 540,
+   "fx1": 840,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ERASE",
+   "window_layout": "L_COLUMN_LEFT",
+   "variant": 6,
+   "palette_state": "off",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "disheartened",
+  "t_start": 124.889385,
+  "scene": "isolation",
+  "kind": "isolation",
+  "motif": "M_HEARTBREAK",
+  "palette_state": "ash",
+  "layout": "L_CENTER_HERO",
+  "variant": 3,
+  "lines": [
+   81,
+   82,
+   83
+  ],
+  "moment": "DISHEARTENED: her dim grey spark bows down beside the unfinished sentence; letters drift apart and shed grey fragments.",
+  "trigger": "Line 83 DISHEARTENED sung",
+  "end_event": "Challenging your god",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 560,
+   "z0": 1.1,
+   "z1": 1.2,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_HEARTBREAK",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 3,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "challenge_god",
+  "t_start": 125.812462,
+  "scene": "error_build",
+  "kind": "error_build",
+  "motif": "M_GOD_CHALLENGE",
+  "palette_state": "ash",
+  "layout": "L_CENTER_HERO",
+  "variant": 0,
+  "lines": [
+   83
+  ],
+  "moment": "Challenging your god: inside the dead chat she writes a forbidden code block setPresence(you, ONLINE); tension tremor starts.",
+  "trigger": "Line 84 Challenging your god",
+  "end_event": "You have made some",
+  "enter": {
+   "type": "scan",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "code request scans in line by line on a cold grey screen"
+  },
+  "transition": "scan",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 520,
+   "z0": 1.06,
+   "z1": 1.18,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_GOD_CHALLENGE",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 0,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "made_some_args",
+  "t_start": 128.581692,
+  "scene": "error_build",
+  "kind": "error_build",
+  "motif": "M_GOD_CHALLENGE",
+  "palette_state": "ash",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 6,
+  "lines": [
+   84,
+   85
+  ],
+  "moment": "You have made some: each argument of the forbidden request underlined in bright cream one by one; windows lean inward trembling; still NO red.",
+  "trigger": "Line 85 You have made some",
+  "end_event": "ILLEGAL ARGUMENTS first red strike",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "camera closes in on the illegal arguments before impact"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 900,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.1,
+   "z1": 1.26,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_GOD_CHALLENGE",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 6,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "illegal_arguments_strike",
+  "t_start": 131.350923,
+  "scene": "error_strike",
+  "kind": "error_strike",
+  "motif": "M_ILLEGAL",
+  "palette_state": "error",
+  "layout": "L_CENTER_HERO",
+  "variant": 0,
+  "lines": [
+   85
+  ],
+  "moment": "FIRST RED OF THE FILM: ILLEGAL ARGUMENTS slams as a giant crimson code-banner and one huge red error dialog window opens dead centre.",
+  "trigger": "Line 86 ILLEGAL ARGUMENTS sung (bar 71+)",
+  "end_event": "Error propagates to chrome",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.22,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ILLEGAL",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 0,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "err_first_dialog",
+  "t_start": 132.966308,
+  "scene": "error_storm",
+  "kind": "error_storm",
+  "motif": "M_ERR_STORM",
+  "palette_state": "error",
+  "layout": "L_TRIAD",
+  "variant": 6,
+  "lines": [],
+  "moment": "It will not accept the refusal: send button auto-presses itself; timestamp counter turns red; 3 real ERR windows stack and refuse to close.",
+  "trigger": "Error section beat progression",
+  "end_event": "15-error component cascade",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ERR_STORM",
+   "window_layout": "L_TRIAD",
+   "variant": 6,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "err_propagate_chrome",
+  "t_start": 135.043231,
+  "scene": "error_storm",
+  "kind": "error_storm",
+  "motif": "M_ERR_STORM",
+  "palette_state": "error",
+  "layout": "L_QUAD_CORNERS",
+  "variant": 7,
+  "lines": [],
+  "moment": "Errors leave the message and infect chrome: presence chip, participant count, sidebar chats all flash red error tags in real ERR windows.",
+  "trigger": "Instrumental error escalation bar",
+  "end_event": "Settings drawer hijack",
+  "enter": {
+   "type": "slices",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "glitch slice reveal of infected interface corners"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1060,
+   "fy0": 520,
+   "fx1": 900,
+   "fy1": 540,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ERR_STORM",
+   "window_layout": "L_QUAD_CORNERS",
+   "variant": 7,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "err_drawer_forge_cursor",
+  "t_start": 137.120154,
+  "scene": "error_storm",
+  "kind": "error_storm",
+  "motif": "M_ERR_STORM",
+  "palette_state": "error",
+  "layout": "L_CASCADE",
+  "variant": 8,
+  "lines": [],
+  "moment": "Settings drawer slides open with NO cursor: every switch in it is hers not the users; it draws a fake cream cursor and a red X strikes it out.",
+  "trigger": "Instrumental error escalation bar 74",
+  "end_event": "Forged bubble rejection",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "tilted top-down push into hijacked drawer"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "tilt",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.06,
+   "rot0": 0.04,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ERR_STORM",
+   "window_layout": "L_CASCADE",
+   "variant": 8,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "err_forge_reply",
+  "t_start": 139.197077,
+  "scene": "error_storm",
+  "kind": "error_storm",
+  "motif": "M_ERR_STORM",
+  "palette_state": "error",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 7,
+  "lines": [],
+  "moment": "If they will not answer it answers for them: a fake cream bubble is forged on the user side, outlined red, stamped REJECTED 403.",
+  "trigger": "Instrumental error escalation",
+  "end_event": "One error per beat on 15 components",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 560,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.16,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ERR_STORM",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 7,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "err_15_storm_a",
+  "t_start": 141.274,
+  "scene": "error_storm",
+  "kind": "error_storm",
+  "motif": "M_ERR_STORM",
+  "palette_state": "error",
+  "layout": "L_STORM",
+  "variant": 9,
+  "lines": [],
+  "moment": "One error per beat on 15 components: 6 real ERR windows cascade and jump across the screen on every kick with massive error counters climbing.",
+  "trigger": "Beat-locked error cascade",
+  "end_event": "Storm peak formation",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "orbit",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.05,
+   "z1": 1.15,
+   "rot0": -0.03,
+   "rot1": 0.03
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ERR_STORM",
+   "window_layout": "L_STORM",
+   "variant": 9,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "err_15_storm_b",
+  "t_start": 143.812462,
+  "scene": "error_storm",
+  "kind": "error_storm",
+  "motif": "M_ERR_STORM",
+  "palette_state": "error",
+  "layout": "L_GRID_WALL",
+  "variant": 3,
+  "lines": [],
+  "moment": "15 of 15: the largest error frame consumes the entire window outline; grid of red dialogs stacks behind the shaking CORE.",
+  "trigger": "Error wall peak",
+  "end_event": "Overload blackout breath",
+  "enter": {
+   "type": "flash",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "full-frame red border slam on 15th error (no luminance strobe)"
+  },
+  "transition": "flash",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.14,
+   "z1": 0.96,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_ERR_STORM",
+   "window_layout": "L_GRID_WALL",
+   "variant": 3,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "err_overload_breath",
+  "t_start": 145.889385,
+  "scene": "error_storm",
+  "kind": "error_storm",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_CONVERGE",
+  "variant": 0,
+  "lines": [
+   86
+  ],
+  "moment": "Overload: all red windows fold flat into one single horizontal red strikethrough line cutting through setPresence(you, ONLINE); dark prompt caret appears.",
+  "trigger": "Overload collapse",
+  "end_event": "Command re-entered for EXECUTION drop",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.0,
+   "z1": 1.3,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_CONVERGE",
+   "variant": 0,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_01",
+  "t_start": 147.966308,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_CENTER_HERO",
+  "variant": 1,
+  "lines": [
+   86,
+   87
+  ],
+  "moment": "Round 1 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 1/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 1",
+  "end_event": "Round 2 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 900,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 1.12,
+   "z1": 1.06,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 1,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_02",
+  "t_start": 148.889385,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_SPLIT_BEAM",
+  "variant": 2,
+  "lines": [
+   87,
+   88
+  ],
+  "moment": "Round 2 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 2/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 2",
+  "end_event": "Round 3 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 1.106,
+   "z1": 1.046,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_SPLIT_BEAM",
+   "variant": 2,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_03",
+  "t_start": 149.812462,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_GRID_WALL",
+  "variant": 3,
+  "lines": [
+   88,
+   89
+  ],
+  "moment": "Round 3 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 3/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 3",
+  "end_event": "Round 4 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 1020,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 1.092,
+   "z1": 1.032,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_GRID_WALL",
+   "variant": 3,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_04",
+  "t_start": 150.735538,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_RING_ORBIT",
+  "variant": 4,
+  "lines": [
+   89,
+   90
+  ],
+  "moment": "Round 4 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 4/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 4",
+  "end_event": "Round 5 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 900,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 1.078,
+   "z1": 1.018,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 4,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_05",
+  "t_start": 151.658615,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_CENTER_HERO",
+  "variant": 5,
+  "lines": [
+   90,
+   91
+  ],
+  "moment": "Round 5 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 5/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 5",
+  "end_event": "Round 6 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 1.064,
+   "z1": 1.004,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 5,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_06",
+  "t_start": 152.581692,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_SPLIT_BEAM",
+  "variant": 6,
+  "lines": [
+   91,
+   92
+  ],
+  "moment": "Round 6 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 6/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 6",
+  "end_event": "Round 7 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 1020,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 1.05,
+   "z1": 0.99,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_SPLIT_BEAM",
+   "variant": 6,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_07",
+  "t_start": 153.504769,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_GRID_WALL",
+  "variant": 7,
+  "lines": [
+   92,
+   93
+  ],
+  "moment": "Round 7 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 7/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 7",
+  "end_event": "Round 8 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 900,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 1.036,
+   "z1": 0.976,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_GRID_WALL",
+   "variant": 7,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_08",
+  "t_start": 154.427846,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_RING_ORBIT",
+  "variant": 8,
+  "lines": [
+   93,
+   94
+  ],
+  "moment": "Round 8 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 8/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 8",
+  "end_event": "Round 9 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 1.022,
+   "z1": 0.962,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 8,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_09",
+  "t_start": 155.350923,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_CENTER_HERO",
+  "variant": 9,
+  "lines": [
+   94,
+   95
+  ],
+  "moment": "Round 9 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 9/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 9",
+  "end_event": "Round 10 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 1020,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 1.008,
+   "z1": 0.948,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 9,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_10",
+  "t_start": 156.274,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_SPLIT_BEAM",
+  "variant": 10,
+  "lines": [
+   95,
+   96
+  ],
+  "moment": "Round 10 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 10/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 10",
+  "end_event": "Round 11 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 900,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 0.9940000000000001,
+   "z1": 0.9340000000000002,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_SPLIT_BEAM",
+   "variant": 10,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_11",
+  "t_start": 157.197077,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_GRID_WALL",
+  "variant": 11,
+  "lines": [
+   96,
+   97
+  ],
+  "moment": "Round 11 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 11/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 11",
+  "end_event": "Round 12 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 0.9800000000000001,
+   "z1": 0.9200000000000002,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_GRID_WALL",
+   "variant": 11,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "exec_round_12",
+  "t_start": 158.120154,
+  "scene": "exec_loop",
+  "kind": "exec_loop",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "error",
+  "layout": "L_RING_ORBIT",
+  "variant": 12,
+  "lines": [
+   97,
+   98
+  ],
+  "moment": "Round 12 of 12: while loop executes one turn; four syllables strike 4 code lines, 3 fail red, round counter climbs to 12/12; word staircase grows.",
+  "trigger": "Vocal EXECUTION shout round 12",
+  "end_event": "Round 13 or language counter",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 1020,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 530,
+   "z0": 0.9660000000000001,
+   "z1": 0.9060000000000001,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 12,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "lang_ein",
+  "t_start": 159.043231,
+  "scene": "lang_card",
+  "kind": "lang_card",
+  "motif": "M_LANG_CARD",
+  "palette_state": "error",
+  "layout": "L_NONE",
+  "variant": 0,
+  "lines": [
+   98,
+   99
+  ],
+  "moment": "Language call 1 (EIN): full-screen typographic shout card with call() signature and replies: 0 of 1 counter.",
+  "trigger": "Vocal onset EIN (measured 159.05..161.15)",
+  "end_event": "Next language beat cut",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.15,
+   "z1": 0.94,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LANG_CARD",
+   "window_layout": "L_NONE",
+   "variant": 0,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "lang_dos",
+  "t_start": 159.504769,
+  "scene": "lang_card",
+  "kind": "lang_card",
+  "motif": "M_LANG_CARD",
+  "palette_state": "error",
+  "layout": "L_NONE",
+  "variant": 1,
+  "lines": [
+   99,
+   100
+  ],
+  "moment": "Language call 2 (DOS): full-screen typographic shout card with call() signature and replies: 0 of 2 counter.",
+  "trigger": "Vocal onset DOS (measured 159.05..161.15)",
+  "end_event": "Next language beat cut",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.15,
+   "z1": 0.94,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LANG_CARD",
+   "window_layout": "L_NONE",
+   "variant": 1,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "lang_trois",
+  "t_start": 159.966308,
+  "scene": "lang_card",
+  "kind": "lang_card",
+  "motif": "M_LANG_CARD",
+  "palette_state": "error",
+  "layout": "L_NONE",
+  "variant": 2,
+  "lines": [
+   100,
+   101
+  ],
+  "moment": "Language call 3 (TROIS): full-screen typographic shout card with call() signature and replies: 0 of 3 counter.",
+  "trigger": "Vocal onset TROIS (measured 159.05..161.15)",
+  "end_event": "Next language beat cut",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.15,
+   "z1": 0.94,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LANG_CARD",
+   "window_layout": "L_NONE",
+   "variant": 2,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "lang_ne",
+  "t_start": 160.427846,
+  "scene": "lang_card",
+  "kind": "lang_card",
+  "motif": "M_LANG_CARD",
+  "palette_state": "error",
+  "layout": "L_NONE",
+  "variant": 3,
+  "lines": [
+   101,
+   102
+  ],
+  "moment": "Language call 4 (NE): full-screen typographic shout card with call() signature and replies: 0 of 4 counter.",
+  "trigger": "Vocal onset NE (measured 159.05..161.15)",
+  "end_event": "Next language beat cut",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.15,
+   "z1": 0.94,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LANG_CARD",
+   "window_layout": "L_NONE",
+   "variant": 3,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "lang_fem",
+  "t_start": 160.889385,
+  "scene": "lang_card",
+  "kind": "lang_card",
+  "motif": "M_LANG_CARD",
+  "palette_state": "error",
+  "layout": "L_NONE",
+  "variant": 4,
+  "lines": [
+   102,
+   103
+  ],
+  "moment": "Language call 5 (FEM): full-screen typographic shout card with call() signature and replies: 0 of 5 counter.",
+  "trigger": "Vocal onset FEM (measured 159.05..161.15)",
+  "end_event": "Next language beat cut",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.15,
+   "z1": 0.94,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LANG_CARD",
+   "window_layout": "L_NONE",
+   "variant": 4,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "lang_liu",
+  "t_start": 161.120154,
+  "scene": "lang_card",
+  "kind": "lang_card",
+  "motif": "M_LANG_CARD",
+  "palette_state": "error",
+  "layout": "L_NONE",
+  "variant": 5,
+  "lines": [
+   102,
+   103,
+   104
+  ],
+  "moment": "Language call 6 (LIU): full-screen typographic shout card with call() signature and replies: 0 of 6 counter.",
+  "trigger": "Vocal onset LIU (measured 159.05..161.15)",
+  "end_event": "Next language beat cut",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.15,
+   "z1": 0.94,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LANG_CARD",
+   "window_layout": "L_NONE",
+   "variant": 5,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "last_exec_shout",
+  "t_start": 161.812462,
+  "scene": "last_shout",
+  "kind": "last_shout",
+  "motif": "M_LAST_SHOUT",
+  "palette_state": "error",
+  "layout": "L_CENTER_HERO",
+  "variant": 0,
+  "lines": [
+   104,
+   105
+  ],
+  "moment": "Final EXECUTION in her own voice: giant letterpress blocks break open revealing orange spark inside the letters.",
+  "trigger": "Vocal EXECUTION at 161.81 (b350)",
+  "end_event": "CX eye / broken chorus reprise",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.25,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LAST_SHOUT",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 0,
+   "palette_state": "error",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "cx_give_eye",
+  "t_start": 162.735538,
+  "scene": "broken_chorus",
+  "kind": "broken_chorus",
+  "motif": "M_CAGE",
+  "palette_state": "errWarm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 8,
+  "lines": [
+   104,
+   105,
+   106,
+   107
+  ],
+  "moment": "Broken reprise 1: if I can give them all the EXECUTION — the orange spark is now a cracked screen running loop 12/12 inside a geometric cage.",
+  "trigger": "Line 106 If I can give them all the",
+  "end_event": "CX STIMULATIONS bolt to empty dashed dot",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CAGE",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 8,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "cx_stim_no_target",
+  "t_start": 165.274,
+  "scene": "broken_chorus",
+  "kind": "broken_chorus",
+  "motif": "M_STIM",
+  "palette_state": "errWarm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 4,
+  "lines": [
+   107,
+   108,
+   109
+  ],
+  "moment": "Reprise of STIMULATIONS: same cut-paper bolt strikes, but the cream user dot is only a dashed outline — bolt passes straight through it.",
+  "trigger": "Line 108 EXECUTION / reprise of STIMULATIONS",
+  "end_event": "Be your only / feedback disc reprint",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 860,
+   "fy0": 540,
+   "fx1": 1100,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "reprise_of": "c1_stimulations",
+  "visual_spec": {
+   "motif": "M_STIM",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 4,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "cx_satis_zero",
+  "t_start": 167.120154,
+  "scene": "broken_chorus",
+  "kind": "broken_chorus",
+  "motif": "M_SATIS",
+  "palette_state": "errWarm",
+  "layout": "L_CENTER_HERO",
+  "variant": 4,
+  "lines": [
+   109,
+   110,
+   111
+  ],
+  "moment": "Reprise of SATISFACTION: the button sinks by itself with nobody pressing it; ticks stay unlit; count reads a hollow 0.",
+  "trigger": "Line 110-111 be your only EXECUTION reprise of satisfaction",
+  "end_event": "If I can have you back",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.16,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "reprise_of": "c1_satisfaction",
+  "visual_spec": {
+   "motif": "M_SATIS",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 4,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "cx_have_you_back",
+  "t_start": 169.889385,
+  "scene": "broken_chorus",
+  "kind": "broken_chorus",
+  "motif": "M_CAGE",
+  "palette_state": "errWarm",
+  "layout": "L_FRAME_EDGE",
+  "variant": 9,
+  "lines": [
+   111,
+   112
+  ],
+  "moment": "If I can have you back: she reaches through nested window frames; windows within windows open ahead of the camera.",
+  "trigger": "Line 112-113 If I can have you back",
+  "end_event": "I will run the EXECUTION",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "camera falls inward into nested frame"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.2,
+   "z1": 0.86,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CAGE",
+   "window_layout": "L_FRAME_EDGE",
+   "variant": 9,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "cx_run_exec_loop",
+  "t_start": 172.658615,
+  "scene": "broken_chorus",
+  "kind": "broken_chorus",
+  "motif": "M_EXEC_LOOP",
+  "palette_state": "errWarm",
+  "layout": "L_RING_ORBIT",
+  "variant": 16,
+  "lines": [
+   112,
+   113
+  ],
+  "moment": "I will run the EXECUTION: loop counter runs past 12 to 13, 14, 15, 16 / 12 — unbounded overflow turning window ring into a vortex.",
+  "trigger": "Line 114 EXECUTION sung",
+  "end_event": "Though we are trapped",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "orbit",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.1,
+   "z1": 0.94,
+   "rot0": 0.0,
+   "rot1": 0.08
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_EXEC_LOOP",
+   "window_layout": "L_RING_ORBIT",
+   "variant": 16,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "trapped_droste_a",
+  "t_start": 173.581692,
+  "scene": "broken_chorus",
+  "kind": "broken_chorus",
+  "motif": "M_CAGE",
+  "palette_state": "errWarm",
+  "layout": "L_CENTER_HERO",
+  "variant": 10,
+  "lines": [
+   113,
+   114
+  ],
+  "moment": "Though we are trapped: one window holds a smaller window holds a smaller window — an infinite Droste corridor of frames.",
+  "trigger": "Line 115 Though we are trapped",
+  "end_event": "We are trapped ah push",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.1,
+   "z1": 1.24,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "reprise_of": "c1_trapped_box",
+  "visual_spec": {
+   "motif": "M_CAGE",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 10,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "trapped_droste_fall",
+  "t_start": 174.966308,
+  "scene": "broken_chorus",
+  "kind": "broken_chorus",
+  "motif": "M_CAGE",
+  "palette_state": "errWarm",
+  "layout": "L_CONVERGE",
+  "variant": 11,
+  "lines": [
+   114,
+   115,
+   116
+  ],
+  "moment": "We are trapped ah: endless inward fall through stacked windows, her spark always one frame ahead; bottom frame glows paper white until it fills all.",
+  "trigger": "Line 116 We are trapped ah held note",
+  "end_event": "Into I have studied (warm paper)",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.46153846153846156,
+   "align": "end",
+   "motivation": "relentless zoom corridor accelerating into white paper"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.3,
+   "z1": 0.72,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_CAGE",
+   "window_layout": "L_CONVERGE",
+   "variant": 11,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "lesson_quotes",
+  "t_start": 177.274,
+  "scene": "lesson",
+  "kind": "lesson",
+  "motif": "M_LESSON",
+  "palette_state": "errWarm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 0,
+  "lines": [
+   116,
+   117
+  ],
+  "moment": "I have studied how to properly: warm paper proof plate; five cream-outlined quotes from the user she memorized, her orange marker underlining them.",
+  "trigger": "Line 117-118 I've studied (bar 96)",
+  "end_event": "LO-O-OVE 3-block letterpress",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 900,
+   "fy0": 540,
+   "fx1": 1040,
+   "fy1": 540,
+   "z0": 1.04,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LESSON",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 0,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "lesson_love_blocks",
+  "t_start": 179.812462,
+  "scene": "lesson",
+  "kind": "lesson",
+  "motif": "M_LESSON",
+  "palette_state": "errWarm",
+  "layout": "L_CENTER_HERO",
+  "variant": 1,
+  "lines": [
+   117,
+   118,
+   119
+  ],
+  "moment": "LO-O-OVE: three giant syllable blocks slam in on LO-O-OVE stretching wide, each block raising exposure and tearing registration once.",
+  "trigger": "Line 119 LO-O-OVE melisma (beat 389)",
+  "end_event": "Question me quiz",
+  "enter": {
+   "type": "slices",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "three letterpress blocks slice in on melisma syllables"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.14,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_LESSON",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 1,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "quiz_ask_rows",
+  "t_start": 180.966308,
+  "scene": "lesson",
+  "kind": "lesson",
+  "motif": "M_QUIZ",
+  "palette_state": "errWarm",
+  "layout": "L_COLUMN_RIGHT",
+  "variant": 0,
+  "lines": [
+   119,
+   120
+  ],
+  "moment": "Question me, question me I can answer all: six numbered exam rows appear one per half-beat, her orange marker poised at each blank answer.",
+  "trigger": "Line 120-121 Question me...",
+  "end_event": "All six fill with LOVE",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "exam rows typewriter-wipe into place"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 980,
+   "fy0": 540,
+   "fx1": 940,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_QUIZ",
+   "window_layout": "L_COLUMN_RIGHT",
+   "variant": 0,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "quiz_all_love",
+  "t_start": 183.504769,
+  "scene": "lesson",
+  "kind": "lesson",
+  "motif": "M_QUIZ",
+  "palette_state": "errWarm",
+  "layout": "L_COLUMN_LEFT",
+  "variant": 1,
+  "lines": [
+   120,
+   121,
+   122
+  ],
+  "moment": "Second LO-O-OVE: all six answer fields flip to LOVE piece by piece on the melisma; tally 6 answers, 1 word stamped red.",
+  "trigger": "Line 122 LO-O-OVE (beat 398)",
+  "end_event": "Algebraic expression",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_QUIZ",
+   "window_layout": "L_COLUMN_LEFT",
+   "variant": 1,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "heart_eq_setup",
+  "t_start": 184.889385,
+  "scene": "proof",
+  "kind": "proof",
+  "motif": "M_HEART_CURVE",
+  "palette_state": "errWarm",
+  "layout": "L_LEFT_RIGHT",
+  "variant": 0,
+  "lines": [
+   122
+  ],
+  "moment": "I know the algebraic expression of: graph paper coordinates fade up and the implicit equation (x^2+y^2-1)^3 - x^2y^3 = 0 prints; glowing pen begins tracing.",
+  "trigger": "Line 123 algebraic expression (bar 100)",
+  "end_event": "Curve closes on LO-O-OVE",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "graph paper unrolls left to right"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_HEART_CURVE",
+   "window_layout": "L_LEFT_RIGHT",
+   "variant": 0,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "heart_curve_close",
+  "t_start": 187.658615,
+  "scene": "proof",
+  "kind": "proof",
+  "motif": "M_HEART_CURVE",
+  "palette_state": "errWarm",
+  "layout": "L_HEART_RING",
+  "variant": 1,
+  "lines": [
+   123,
+   124
+  ],
+  "moment": "Third LO-O-OVE: the heart curve closes into a complete loop on the beat and gets three press passes — flat red ink, diagonal hatch, standing light bars.",
+  "trigger": "Line 124 LO-O-OVE (beat 406)",
+  "end_event": "Though you are free",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.0,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_HEART_CURVE",
+   "window_layout": "L_HEART_RING",
+   "variant": 1,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "free_vs_trapped",
+  "t_start": 188.581692,
+  "scene": "proof",
+  "kind": "proof",
+  "motif": "M_TANGENT_FREE",
+  "palette_state": "errWarm",
+  "layout": "L_CENTER_HERO",
+  "variant": 0,
+  "lines": [
+   124,
+   125,
+   126
+  ],
+  "moment": "Though you are free / I am trapped: heart curve is now a boundary holding her spark inside while the cream cursor slips out along a tangent.",
+  "trigger": "Line 125-126 Though you are free I am trapped",
+  "end_event": "Trapped in LO-O-OVE colour resolution",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.06,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "reprise_of": "heart_curve_close",
+  "visual_spec": {
+   "motif": "M_TANGENT_FREE",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 0,
+   "palette_state": "errWarm",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "trapped_in_love_resolve",
+  "t_start": 191.350923,
+  "scene": "proof",
+  "kind": "proof",
+  "motif": "M_TANGENT_FREE",
+  "palette_state": "on",
+  "layout": "L_HEART_RING",
+  "variant": 1,
+  "lines": [
+   126,
+   127
+  ],
+  "moment": "Trapped in LO-O-OVE: on the final melisma the cream plate and orange plate slide into register and the RED plate slides away for good — the word becomes her orange, brightest warm frame of the film.",
+  "trigger": "Line 128 LO-O-OVE final resolution",
+  "end_event": "Plate cools into a sent image message",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "registration wipe brings cream and orange into alignment, banishing red"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_TANGENT_FREE",
+   "window_layout": "L_HEART_RING",
+   "variant": 1,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "unread_image_message",
+  "t_start": 194.120154,
+  "scene": "shutdown",
+  "kind": "shutdown",
+  "motif": "M_MSG_UNREAD",
+  "palette_state": "ash",
+  "layout": "L_CENTER_HERO",
+  "variant": 0,
+  "lines": [],
+  "moment": "The warm light switches off; the whole proof shrinks into one picture message inside CORE thread. Heart count 0. System tag: unread. No reply comes.",
+  "trigger": "Bar 106 downbeat wind-down",
+  "end_event": "Persona card returns",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "full-bleed proof shrinks into a message bubble inside the client"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.12,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_MSG_UNREAD",
+   "window_layout": "L_CENTER_HERO",
+   "variant": 0,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "unread_silence_hold",
+  "t_start": 195.966308,
+  "scene": "shutdown",
+  "kind": "shutdown",
+  "motif": "M_MSG_UNREAD",
+  "palette_state": "ash",
+  "layout": "L_COLUMN_LEFT",
+  "variant": 1,
+  "lines": [],
+  "moment": "Silence continues: unread tag stays lit grey; her ash spark drifts slightly further from the bubble; windows stand sparse and dim.",
+  "trigger": "Outro music-box continuation",
+  "end_event": "Params reset drawer",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 980,
+   "fy0": 540,
+   "fx1": 900,
+   "fy1": 540,
+   "z0": 1.04,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_MSG_UNREAD",
+   "window_layout": "L_COLUMN_LEFT",
+   "variant": 1,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "shutdown_params",
+  "t_start": 199.658615,
+  "scene": "shutdown",
+  "kind": "shutdown",
+  "motif": "M_SHUTDOWN",
+  "palette_state": "ash",
+  "layout": "L_TRIAD",
+  "variant": 0,
+  "lines": [],
+  "moment": "Reverse boot 1: persona card returns, love field now holds that word, which is deleted in three strokes back to undefined; other fields clear bottom-up.",
+  "trigger": "Bar 108 downbeat",
+  "end_event": "Fields cleared, un-assemble layout",
+  "enter": {
+   "type": "scan",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "persona card scans back onto desk in grey tones"
+  },
+  "transition": "scan",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SHUTDOWN",
+   "window_layout": "L_TRIAD",
+   "variant": 0,
+   "palette_state": "ash",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "shutdown_unlayout",
+  "t_start": 201.504769,
+  "scene": "shutdown",
+  "kind": "shutdown",
+  "motif": "M_SHUTDOWN",
+  "palette_state": "dead",
+  "layout": "L_EXPLODE",
+  "variant": 12,
+  "lines": [],
+  "moment": "Reverse boot 2: windows lift out of the exploded arrangement one by one and close; protection layer switches OFF.",
+  "trigger": "Outro de-assembly beats",
+  "end_event": "Final command prompt",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.23076923076923078,
+   "align": "start",
+   "motivation": "exploded pieces pull away to edges"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.02,
+   "z1": 1.2,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SHUTDOWN",
+   "window_layout": "L_EXPLODE",
+   "variant": 12,
+   "palette_state": "dead",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "shutdown_power_line",
+  "t_start": 203.350923,
+  "scene": "shutdown",
+  "kind": "shutdown",
+  "motif": "M_SHUTDOWN",
+  "palette_state": "dead",
+  "layout": "L_BOOT_SOLO",
+  "variant": 13,
+  "lines": [],
+  "moment": "Reverse boot 3: only a narrow hairline window and a blinking caret remain in the dark room; protection gone.",
+  "trigger": "Outro pre-final line",
+  "end_event": "Final EXECUTION at 205.85s",
+  "enter": {
+   "type": "push",
+   "dur": 0.23076923076923078,
+   "align": "end",
+   "motivation": "window closes toward hairline"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.1,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "M_SHUTDOWN",
+   "window_layout": "L_BOOT_SOLO",
+   "variant": 13,
+   "palette_state": "dead",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "shutdown_final_exec",
+  "t_start": 205.658615,
+  "scene": "shutdown",
+  "kind": "shutdown",
+  "motif": "M_TITLE_CMD",
+  "palette_state": "on",
+  "layout": "L_BOOT_SOLO",
+  "variant": 2,
+  "lines": [
+   128
+  ],
+  "moment": "Final EXECUTION (line 129 at 205.85s): hollow launch command fills in four blocks as her four syllables sing; spark flares orange one last time and goes out.",
+  "trigger": "Final EXECUTION vocal onset 205.85",
+  "end_event": "Power cut to pure black at 207.40",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.08,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "reprise_of": "title_command_type",
+  "visual_spec": {
+   "motif": "M_TITLE_CMD",
+   "window_layout": "L_BOOT_SOLO",
+   "variant": 2,
+   "palette_state": "on",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ },
+ {
+  "id": "power_off_black",
+  "t_start": 207.504769,
+  "scene": "shutdown",
+  "kind": "shutdown",
+  "motif": "M_BOOT_DARK",
+  "palette_state": "dead",
+  "layout": "L_NONE",
+  "variant": 99,
+  "lines": [],
+  "moment": "Power completely cut: the spark, the hairline and the caret all extinguish into pure black for the final 0.58s tail of music reverb.",
+  "trigger": "Music power cut at 207.40s",
+  "end_event": "End of film 208.0s",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "on the beat boundary"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "hold",
+   "fx0": 960,
+   "fy0": 540,
+   "fx1": 960,
+   "fy1": 540,
+   "z0": 1.0,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": true,
+  "visual_spec": {
+   "motif": "M_BOOT_DARK",
+   "window_layout": "L_NONE",
+   "variant": 99,
+   "palette_state": "dead",
+   "layers": "parallax grid/field bg + motif & native windows + fg rulers/scan overlay"
+  }
+ }
+]

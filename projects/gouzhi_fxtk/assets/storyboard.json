@@ -1,0 +1,2158 @@
+[
+ {
+  "id": "intro_star_0",
+  "t_start": 0.091833,
+  "scene": "intro",
+  "kind": "intro",
+  "motif": "G_ENV_OPEN",
+  "palette_state": "night",
+  "layout": 0,
+  "variant": 0,
+  "lines": [],
+  "moment": "A quiet plum night desk: one gold seal on a closed envelope, two distant rings.",
+  "trigger": "First synth chord",
+  "end_event": "Envelope flap begins to open",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_ENV_OPEN",
+   "constellation": 0,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "intro_env_1",
+  "t_start": 5.385166,
+  "scene": "intro",
+  "kind": "intro",
+  "motif": "G_ENV_OPEN",
+  "palette_state": "night",
+  "layout": 5,
+  "variant": 1,
+  "lines": [],
+  "moment": "Envelope flap opens; letter paper rises a little, gold star motes orbit.",
+  "trigger": "Bar 4 downbeat",
+  "end_event": "Letter rises higher",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1000,
+   "fy0": 480,
+   "fx1": 900,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_ENV_OPEN",
+   "constellation": 5,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "intro_env_2",
+  "t_start": 10.678499,
+  "scene": "intro",
+  "kind": "intro",
+  "motif": "G_ENV_OPEN",
+  "palette_state": "night",
+  "layout": 3,
+  "variant": 2,
+  "lines": [],
+  "moment": "Letter slides half out of envelope, first faint rose-pink line of writing appears on the sheet.",
+  "trigger": "Bar 8 downbeat",
+  "end_event": "Riser toward first sung line",
+  "enter": {
+   "type": "push",
+   "dur": 0.26466665,
+   "align": "end",
+   "motivation": "letter slides upward on push"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "pan_up",
+   "fx0": 960,
+   "fy0": 520,
+   "fx1": 960,
+   "fy1": 450,
+   "z0": 1.0,
+   "z1": 1.06,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_ENV_OPEN",
+   "constellation": 3,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "intro_assemble",
+  "t_start": 16.236499,
+  "scene": "intro",
+  "kind": "intro",
+  "motif": "G_ENV_OPEN",
+  "palette_state": "night",
+  "layout": 6,
+  "variant": 3,
+  "lines": [],
+  "moment": "Six windows align into a ceremonial frame around the opening letter; rings drift inward slowly.",
+  "trigger": "Pre-verse build bar",
+  "end_event": "22.07s first vocal line",
+  "enter": {
+   "type": "slices",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "window constellation settles before first line"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.1,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_ENV_OPEN",
+   "constellation": 6,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "v1_letter_start",
+  "t_start": 22.059165,
+  "scene": "verse1",
+  "kind": "verse1",
+  "motif": "G_TRIPTYCH",
+  "palette_state": "paper",
+  "layout": 6,
+  "variant": 0,
+  "lines": [
+   0
+  ],
+  "moment": "Line 1 你是信的开头诗的内容: cream letter sheet fills the view, three panels begin unfolding (letter / poem).",
+  "trigger": "Line 1 vocal onset",
+  "end_event": "Line 2 童话的结尾",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 840,
+   "fy0": 480,
+   "fx1": 1020,
+   "fy1": 480,
+   "z0": 1.04,
+   "z1": 1.1,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_TRIPTYCH",
+   "constellation": 6,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "v1_fairytale_end",
+  "t_start": 24.970498,
+  "scene": "verse1",
+  "kind": "verse1",
+  "motif": "G_TRIPTYCH",
+  "palette_state": "paper",
+  "layout": 1,
+  "variant": 1,
+  "lines": [
+   1
+  ],
+  "moment": "Line 2 童话的结尾: third panel flips down revealing geometric castle spires and a crescent arch window.",
+  "trigger": "Line 2 onset",
+  "end_event": "Line 3 miracle",
+  "enter": {
+   "type": "slices",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "third panel unfolds down like a paper flap"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.1,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_TRIPTYCH",
+   "constellation": 1,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "v1_miracle",
+  "t_start": 27.087832,
+  "scene": "verse1",
+  "kind": "verse1",
+  "motif": "G_MIRACLE",
+  "palette_state": "night",
+  "layout": 5,
+  "variant": 0,
+  "lines": [
+   2
+  ],
+  "moment": "Line 3 你是理所当然的奇迹: night velvet returns, a rose-gold eight-point starburst blooms outward from centre.",
+  "trigger": "Line 3 onset",
+  "end_event": "Line 4 moon",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.15,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_MIRACLE",
+   "constellation": 5,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "v1_moon_beauty",
+  "t_start": 30.263831,
+  "scene": "verse1",
+  "kind": "verse1",
+  "motif": "G_MOON",
+  "palette_state": "night",
+  "layout": 7,
+  "variant": 0,
+  "lines": [
+   3
+  ],
+  "moment": "Line 4 你是月色真美: golden crescent moon hangs in deep plum sky with orbiting star points and a thin pink ring orbit.",
+  "trigger": "Line 4 onset",
+  "end_event": "Line 5 Santa gift",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.05,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_MOON",
+   "constellation": 7,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "v1_santa_gift",
+  "t_start": 32.645831,
+  "scene": "verse1",
+  "kind": "verse1",
+  "motif": "G_GIFT",
+  "palette_state": "paper",
+  "layout": 4,
+  "variant": 0,
+  "lines": [
+   4,
+   5
+  ],
+  "moment": "Line 5 你是圣诞老人送给我: red-and-gold geometric gift box drops onto paper stage and bounces on beat.",
+  "trigger": "Line 5 onset",
+  "end_event": "Gift opens on next line",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1040,
+   "fy0": 480,
+   "fx1": 920,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_GIFT",
+   "constellation": 4,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "v1_good_gift",
+  "t_start": 36.351164,
+  "scene": "verse1",
+  "kind": "verse1",
+  "motif": "G_GIFT",
+  "palette_state": "paper",
+  "layout": 1,
+  "variant": 1,
+  "lines": [
+   5
+  ],
+  "moment": "Line 6 好孩子的礼物: gift lid pops off on the kick and gold star confetti rises out of the box.",
+  "trigger": "Line 6 onset",
+  "end_event": "Line 7 three thousand worlds",
+  "enter": {
+   "type": "push",
+   "dur": 0.26466665,
+   "align": "end",
+   "motivation": "camera pushes slightly as gift lid pops"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.16,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_GIFT",
+   "constellation": 1,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "v1_worlds_dots",
+  "t_start": 38.468498,
+  "scene": "verse1",
+  "kind": "verse1",
+  "motif": "G_DROP",
+  "palette_state": "night",
+  "layout": 6,
+  "variant": 0,
+  "lines": [
+   6
+  ],
+  "moment": "Line 7 你是三千美丽世界里: thousands-feel field of tiny gold and pink dots fills screen, one brighter drop gathers in centre.",
+  "trigger": "Line 7 onset",
+  "end_event": "Line 8 drop falls",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.12,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_DROP",
+   "constellation": 6,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "v1_one_drop",
+  "t_start": 41.644497,
+  "scene": "verse1",
+  "kind": "verse1",
+  "motif": "G_DROP",
+  "palette_state": "night",
+  "layout": 2,
+  "variant": 1,
+  "lines": [
+   7,
+   8
+  ],
+  "moment": "Line 8 我的一瓢水: a single luminous water drop falls and strikes concentric ripples that light up gold rings.",
+  "trigger": "Line 8 onset",
+  "end_event": "Chorus 1 approach rings",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.2,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_DROP",
+   "constellation": 2,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "c1_closer_1",
+  "t_start": 43.761831,
+  "scene": "chorus1",
+  "kind": "chorus1",
+  "motif": "G_APPROACH",
+  "palette_state": "warm",
+  "layout": 0,
+  "variant": 0,
+  "lines": [
+   8
+  ],
+  "moment": "Line 9 所以让我再靠近一点点: rose ring and gold ring take one discrete step closer on this bar.",
+  "trigger": "Line 9 onset",
+  "end_event": "Warmth line",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.05,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_APPROACH",
+   "constellation": 0,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "c1_closer_2",
+  "t_start": 45.34983,
+  "scene": "chorus1",
+  "kind": "chorus1",
+  "motif": "G_APPROACH",
+  "palette_state": "warm",
+  "layout": 3,
+  "variant": 1,
+  "lines": [
+   8
+  ],
+  "moment": "Approach continues in a smaller step: distance between rings visibly shrinks by one notch, ribbon between them slackens less.",
+  "trigger": "Bar subdivision cue",
+  "end_event": "Line 10 因为你太温暖",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 900,
+   "fy0": 480,
+   "fx1": 1020,
+   "fy1": 480,
+   "z0": 1.08,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_APPROACH",
+   "constellation": 3,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "c1_warmth",
+  "t_start": 47.202497,
+  "scene": "chorus1",
+  "kind": "chorus1",
+  "motif": "G_WARMTH",
+  "palette_state": "warm",
+  "layout": 1,
+  "variant": 0,
+  "lines": [
+   9
+  ],
+  "moment": "Line 10 因为你太温暖: warm golden concentric glow arcs radiate gently around the pink ring, its colour deepens warmly.",
+  "trigger": "Line 10 onset",
+  "end_event": "Line 11 坚强一点点",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_WARMTH",
+   "constellation": 1,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "c1_stronger",
+  "t_start": 49.584497,
+  "scene": "chorus1",
+  "kind": "chorus1",
+  "motif": "G_STRONG",
+  "palette_state": "paper",
+  "layout": 5,
+  "variant": 0,
+  "lines": [
+   10,
+   11
+  ],
+  "moment": "Line 11 我会再变得坚强一点点: faceted polygon armour petals fold around the pink ring one by one on beats.",
+  "trigger": "Line 11 onset",
+  "end_event": "Softness line",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_STRONG",
+   "constellation": 5,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "c1_softer",
+  "t_start": 53.025163,
+  "scene": "chorus1",
+  "kind": "chorus1",
+  "motif": "G_SOFT",
+  "palette_state": "warm",
+  "layout": 7,
+  "variant": 0,
+  "lines": [
+   11,
+   12
+  ],
+  "moment": "Line 12 因为你太柔软: armour dissolves into soft springy ribbon waves curving gently between the two rings.",
+  "trigger": "Line 12 onset",
+  "end_event": "Line 13 golden covenant",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1020,
+   "fy0": 480,
+   "fx1": 940,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SOFT",
+   "constellation": 7,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "c1_covenant",
+  "t_start": 55.407163,
+  "scene": "chorus1",
+  "kind": "chorus1",
+  "motif": "G_COVENANT",
+  "palette_state": "gold",
+  "layout": 4,
+  "variant": 0,
+  "lines": [
+   12,
+   13
+  ],
+  "moment": "Line 13 交换无名指金色的契约: GOLD COVENANT FIRST TIME — rings interlock, VOW wax-seal modal window pops, gold double frame shines.",
+  "trigger": "Line 13 onset",
+  "end_event": "Line 14 给彼此岁月",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "golden covenant zooms in on chord accent"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.16,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_COVENANT",
+   "constellation": 4,
+   "palette_state": "gold"
+  }
+ },
+ {
+  "id": "c1_years",
+  "t_start": 58.583163,
+  "scene": "chorus1",
+  "kind": "chorus1",
+  "motif": "G_COVENANT",
+  "palette_state": "gold",
+  "layout": 6,
+  "variant": 1,
+  "lines": [
+   13,
+   14
+  ],
+  "moment": "Line 14 给彼此岁月: rings rotate slowly together inside engraved year-ring circles, golden light halo grows.",
+  "trigger": "Line 14 onset",
+  "end_event": "Line 15 牵着手",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.0,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_COVENANT",
+   "constellation": 6,
+   "palette_state": "gold"
+  }
+ },
+ {
+  "id": "c1_hand_in_hand",
+  "t_start": 61.22983,
+  "scene": "chorus1",
+  "kind": "chorus1",
+  "motif": "G_ROAD",
+  "palette_state": "paper",
+  "layout": 2,
+  "variant": 0,
+  "lines": [
+   14
+  ],
+  "moment": "Line 15 说好从今以后都牵着手: interlocked rings move to start of a golden perspective road stretching to the horizon.",
+  "trigger": "Line 15 onset",
+  "end_event": "Line 16 因为要走很远",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.04,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_ROAD",
+   "constellation": 2,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "c1_long_way",
+  "t_start": 64.141163,
+  "scene": "chorus1",
+  "kind": "chorus1",
+  "motif": "G_ROAD",
+  "palette_state": "paper",
+  "layout": 5,
+  "variant": 1,
+  "lines": [
+   15
+  ],
+  "moment": "Line 16 因为要走很远: golden road extends far with rhythmic cross-ties and star lanterns rushing gently forward.",
+  "trigger": "Line 16 onset",
+  "end_event": "Instrumental interlude 1",
+  "enter": {
+   "type": "push",
+   "dur": 0.26466665,
+   "align": "end",
+   "motivation": "beat cut"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.08,
+   "z1": 1.16,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_ROAD",
+   "constellation": 5,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "i1_flower_a",
+  "t_start": 67.581829,
+  "scene": "interlude1",
+  "kind": "interlude1",
+  "motif": "G_PAPER_FLOWER",
+  "palette_state": "night",
+  "layout": 4,
+  "variant": 0,
+  "lines": [],
+  "moment": "Interlude 1: six-petal geometric origami flower blooms in rose and gold on deep plum night; windows in four-quadrant symmetry.",
+  "trigger": "Instrumental bar after line 17",
+  "end_event": "Flower rotation phase 2",
+  "enter": {
+   "type": "slices",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.12,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_PAPER_FLOWER",
+   "constellation": 4,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "i1_flower_b",
+  "t_start": 74.198495,
+  "scene": "interlude1",
+  "kind": "interlude1",
+  "motif": "G_PAPER_FLOWER",
+  "palette_state": "warm",
+  "layout": 7,
+  "variant": 1,
+  "lines": [],
+  "moment": "Paper flower blooms a second layer of gold petals, counter-rotating slowly; window constellation mirrors.",
+  "trigger": "Bar 40 region",
+  "end_event": "Paper flower bright phase",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1000,
+   "fy0": 480,
+   "fx1": 900,
+   "fy1": 480,
+   "z0": 1.04,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_PAPER_FLOWER",
+   "constellation": 7,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "i1_flower_c",
+  "t_start": 80.815162,
+  "scene": "interlude1",
+  "kind": "interlude1",
+  "motif": "G_PAPER_FLOWER",
+  "palette_state": "paper",
+  "layout": 6,
+  "variant": 2,
+  "lines": [],
+  "moment": "Paper flower on warm paper plate with fine ink petals and gold veins, spiralling geometry lines around.",
+  "trigger": "Bar 44",
+  "end_event": "Bridge pre-verse lift",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.12,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_PAPER_FLOWER",
+   "constellation": 6,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "i1_flower_d",
+  "t_start": 86.108495,
+  "scene": "interlude1",
+  "kind": "interlude1",
+  "motif": "G_PAPER_FLOWER",
+  "palette_state": "night",
+  "layout": 1,
+  "variant": 3,
+  "lines": [],
+  "moment": "Paper flower folds inward into a small glowing bud that opens into mountain contour lines for verse 2.",
+  "trigger": "Verse 2 riser",
+  "end_event": "Line 18 万水千山",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.5293333,
+   "align": "end",
+   "motivation": "bud zooms out into mountain contours"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.2,
+   "z1": 0.94,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_PAPER_FLOWER",
+   "constellation": 1,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "v2_adventure",
+  "t_start": 90.078494,
+  "scene": "verse2",
+  "kind": "verse2",
+  "motif": "G_MOUNTAIN",
+  "palette_state": "paper",
+  "layout": 6,
+  "variant": 0,
+  "lines": [
+   16
+  ],
+  "moment": "Line 18 你是我万水千山的冒险: nested contour mountain ridges appear with a dashed gold trail winding upward.",
+  "trigger": "Line 18 onset",
+  "end_event": "Line 19 标记点",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_up",
+   "fx0": 960,
+   "fy0": 560,
+   "fx1": 960,
+   "fy1": 440,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_MOUNTAIN",
+   "constellation": 6,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "v2_marker_flag",
+  "t_start": 92.989828,
+  "scene": "verse2",
+  "kind": "verse2",
+  "motif": "G_MOUNTAIN",
+  "palette_state": "paper",
+  "layout": 1,
+  "variant": 1,
+  "lines": [
+   17
+  ],
+  "moment": "Line 19 要找的标记点: a rose pennant flag plants onto the highest summit on the beat with radiating gold tick marks.",
+  "trigger": "Line 19 onset",
+  "end_event": "Line 20 分割的线",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.12,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_MOUNTAIN",
+   "constellation": 1,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "v2_divide",
+  "t_start": 95.107161,
+  "scene": "verse2",
+  "kind": "verse2",
+  "motif": "G_SPLIT_LINE",
+  "palette_state": "night",
+  "layout": 3,
+  "variant": 0,
+  "lines": [
+   18
+  ],
+  "moment": "Line 20 你是分割我人生的线: one bright vertical gold line splits the stage; left half cool grey-pink, right half warm rose.",
+  "trigger": "Line 20 onset",
+  "end_event": "Line 21 相连",
+  "enter": {
+   "type": "scan",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "dividing line scans down the centre"
+  },
+  "transition": "scan",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.05,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SPLIT_LINE",
+   "constellation": 3,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "v2_connect",
+  "t_start": 98.28316,
+  "scene": "verse2",
+  "kind": "verse2",
+  "motif": "G_SPLIT_LINE",
+  "palette_state": "warm",
+  "layout": 5,
+  "variant": 1,
+  "lines": [
+   19
+  ],
+  "moment": "Line 21 又将它们相连: golden stitch arcs bridge across the dividing line one by one on beats, sewing both halves together.",
+  "trigger": "Line 21 onset",
+  "end_event": "Line 22 前世回眸",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 880,
+   "fy0": 480,
+   "fx1": 1040,
+   "fy1": 480,
+   "z0": 1.08,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SPLIT_LINE",
+   "constellation": 5,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "v2_past_life",
+  "t_start": 100.66516,
+  "scene": "verse2",
+  "kind": "verse2",
+  "motif": "G_REINCARN",
+  "palette_state": "night",
+  "layout": 0,
+  "variant": 0,
+  "lines": [
+   20,
+   21
+  ],
+  "moment": "Line 22 你是前世千次的回眸: concentric golden arc fans sweep and rotate like turning pages of a thousand glances.",
+  "trigger": "Line 22 onset",
+  "end_event": "Line 23 虔诚牵的手",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_REINCARN",
+   "constellation": 0,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "v2_devout_hand",
+  "t_start": 104.105827,
+  "scene": "verse2",
+  "kind": "verse2",
+  "motif": "G_SOFT",
+  "palette_state": "night",
+  "layout": 6,
+  "variant": 2,
+  "lines": [
+   21,
+   22
+  ],
+  "moment": "Line 23 虔诚牵的手: two ribbons braid into a single warm rope linking the pink and gold rings in orbit.",
+  "trigger": "Line 23 onset",
+  "end_event": "Line 24 其余一切",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1020,
+   "fy0": 480,
+   "fx1": 900,
+   "fy1": 480,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SOFT",
+   "constellation": 6,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "v2_all_things",
+  "t_start": 106.22316,
+  "scene": "verse2",
+  "kind": "verse2",
+  "motif": "G_CRYSTAL",
+  "palette_state": "night",
+  "layout": 2,
+  "variant": 0,
+  "lines": [
+   22,
+   23
+  ],
+  "moment": "Line 24 你是其余所有的一切: small floating rings, stars and letter envelopes drift around a bright centre.",
+  "trigger": "Line 24 onset",
+  "end_event": "Line 25 我的世界",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_CRYSTAL",
+   "constellation": 2,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "v2_my_world",
+  "t_start": 109.39916,
+  "scene": "verse2",
+  "kind": "verse2",
+  "motif": "G_CRYSTAL",
+  "palette_state": "paper",
+  "layout": 5,
+  "variant": 1,
+  "lines": [
+   23
+  ],
+  "moment": "Line 25 是我的世界: they settle inside a crystal glass orb containing a tiny crescent moon, castle and star.",
+  "trigger": "Line 25 onset",
+  "end_event": "Chorus 2 sparkle",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.04,
+   "z1": 1.16,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_CRYSTAL",
+   "constellation": 5,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "c2_shine_1",
+  "t_start": 111.78116,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "G_SPARKLE",
+  "palette_state": "night",
+  "layout": 0,
+  "variant": 0,
+  "lines": [
+   24,
+   25
+  ],
+  "moment": "Line 26 所以请你再闪亮一点点: four-point diamond stars light up one by one on beats around the pink ring.",
+  "trigger": "Line 26 onset",
+  "end_event": "Line 27 尽管我太平凡",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.04,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SPARKLE",
+   "constellation": 0,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "c2_plain_me",
+  "t_start": 115.221826,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "G_PLAIN",
+  "palette_state": "pure",
+  "layout": 6,
+  "variant": 0,
+  "lines": [
+   25
+  ],
+  "moment": "Line 27 尽管我太平凡: colour deliberately drops to muted blush-grey, one small plain circle on quiet graph paper.",
+  "trigger": "Line 27 onset (contrast dip)",
+  "end_event": "Line 28 柔软一点点",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.08,
+   "z1": 1.02,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_PLAIN",
+   "constellation": 6,
+   "palette_state": "pure"
+  }
+ },
+ {
+  "id": "c2_soft_again",
+  "t_start": 117.339159,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "G_SOFT",
+  "palette_state": "paper",
+  "layout": 3,
+  "variant": 2,
+  "lines": [
+   26,
+   27
+  ],
+  "moment": "Line 28 我会再变得柔软一点点: colour returns gently as paper-rose, soft pink silk curves wrap around the small ring.",
+  "trigger": "Line 28 onset",
+  "end_event": "Line 29 太敏感",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1020,
+   "fy0": 480,
+   "fx1": 940,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SOFT",
+   "constellation": 3,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "c2_sensitive",
+  "t_start": 121.309159,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "G_RIPPLE",
+  "palette_state": "warm",
+  "layout": 7,
+  "variant": 0,
+  "lines": [
+   27,
+   28
+  ],
+  "moment": "Line 29 因为你太敏感: fine close-spaced ripple rings tremble delicately outward on every syllable.",
+  "trigger": "Line 29 onset",
+  "end_event": "Line 30 second golden covenant",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.08,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_RIPPLE",
+   "constellation": 7,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "c2_covenant2",
+  "t_start": 123.161826,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "G_COVENANT",
+  "palette_state": "gold",
+  "layout": 4,
+  "variant": 2,
+  "lines": [
+   28
+  ],
+  "moment": "Line 30 交换无名指金色的契约 (reprise 2): rings larger and interlocked deeper, VOW modal returns with double wax seal.",
+  "trigger": "Line 30 onset",
+  "end_event": "Line 31 给彼此岁月",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.16,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_COVENANT",
+   "constellation": 4,
+   "palette_state": "gold"
+  },
+  "reprise_of": "c1_covenant"
+ },
+ {
+  "id": "c2_years2",
+  "t_start": 126.337825,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "G_COVENANT",
+  "palette_state": "gold",
+  "layout": 0,
+  "variant": 3,
+  "lines": [
+   29
+  ],
+  "moment": "Line 31 给彼此岁月: engraved rings of years orbit the interlocked rings.",
+  "trigger": "Line 31 onset",
+  "end_event": "Line 32 牵着手",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 900,
+   "fy0": 480,
+   "fx1": 1020,
+   "fy1": 480,
+   "z0": 1.02,
+   "z1": 1.1,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_COVENANT",
+   "constellation": 0,
+   "palette_state": "gold"
+  },
+  "reprise_of": "c1_years"
+ },
+ {
+  "id": "c2_road2",
+  "t_start": 128.719825,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "G_ROAD",
+  "palette_state": "paper",
+  "layout": 2,
+  "variant": 2,
+  "lines": [
+   30
+  ],
+  "moment": "Line 32 说好从今以后都牵着手: golden road opens again, warm and brighter.",
+  "trigger": "Line 32 onset",
+  "end_event": "Line 33 不管要走多远",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_ROAD",
+   "constellation": 2,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "c2_how_far",
+  "t_start": 131.895825,
+  "scene": "chorus2",
+  "kind": "chorus2",
+  "motif": "G_ROAD",
+  "palette_state": "paper",
+  "layout": 5,
+  "variant": 3,
+  "lines": [
+   31
+  ],
+  "moment": "Line 33 不管要走多远: at the end of the golden road a glowing heart-shaped doorway opens.",
+  "trigger": "Line 33 onset",
+  "end_event": "Interlude 2 souvenir wall",
+  "enter": {
+   "type": "push",
+   "dur": 0.26466665,
+   "align": "end",
+   "motivation": "beat cut"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.1,
+   "z1": 1.2,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_ROAD",
+   "constellation": 5,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "i2_souvenir_1",
+  "t_start": 134.542492,
+  "scene": "interlude2",
+  "kind": "interlude2",
+  "motif": "G_SOUVENIR",
+  "palette_state": "paper",
+  "layout": 4,
+  "variant": 0,
+  "lines": [],
+  "moment": "Interlude 2: keepsake album wall opens; envelope and crescent moon tiles receive gold highlight frames first.",
+  "trigger": "Instrumental bridge start",
+  "end_event": "Next tiles light up",
+  "enter": {
+   "type": "slices",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SOUVENIR",
+   "constellation": 4,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "i2_souvenir_2",
+  "t_start": 140.100491,
+  "scene": "interlude2",
+  "kind": "interlude2",
+  "motif": "G_SOUVENIR",
+  "palette_state": "paper",
+  "layout": 7,
+  "variant": 1,
+  "lines": [],
+  "moment": "Keepsake wall lights gift box and water drop tiles one by one on beats.",
+  "trigger": "Bridge bar progression",
+  "end_event": "Next tiles",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_l",
+   "fx0": 1020,
+   "fy0": 480,
+   "fx1": 920,
+   "fy1": 480,
+   "z0": 1.08,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SOUVENIR",
+   "constellation": 7,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "i2_souvenir_3",
+  "t_start": 145.923158,
+  "scene": "interlude2",
+  "kind": "interlude2",
+  "motif": "G_SOUVENIR",
+  "palette_state": "warm",
+  "layout": 3,
+  "variant": 2,
+  "lines": [],
+  "moment": "Keepsake wall lights mountain flag and interlocked rings tiles; whole wall glows warm berry.",
+  "trigger": "Bridge bar progression 2",
+  "end_event": "Final souvenir frame",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SOUVENIR",
+   "constellation": 3,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "i2_souvenir_rise",
+  "t_start": 151.745824,
+  "scene": "interlude2",
+  "kind": "interlude2",
+  "motif": "G_SPARKLE",
+  "palette_state": "night",
+  "layout": 6,
+  "variant": 4,
+  "lines": [
+   32
+  ],
+  "moment": "Final chorus riser: all keepsake stars lift into the sky as four-point stars; drums build toward 157.56s.",
+  "trigger": "Final chorus build",
+  "end_event": "Line 35 让我再靠近一点点",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.5293333,
+   "align": "end",
+   "motivation": "riser zoom pulls stars upward before final chorus"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.18,
+   "z1": 0.96,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SPARKLE",
+   "constellation": 6,
+   "palette_state": "night"
+  }
+ },
+ {
+  "id": "f_closer_1",
+  "t_start": 157.56849,
+  "scene": "final_chorus",
+  "kind": "final_chorus",
+  "motif": "G_APPROACH",
+  "palette_state": "warm",
+  "layout": 0,
+  "variant": 5,
+  "lines": [
+   32
+  ],
+  "moment": "Line 35 让我再靠近一点点: final approach — rings are now only a finger-width apart.",
+  "trigger": "Line 35 onset",
+  "end_event": "Line 36 温暖",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_APPROACH",
+   "constellation": 0,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "f_warmth",
+  "t_start": 160.215157,
+  "scene": "final_chorus",
+  "kind": "final_chorus",
+  "motif": "G_WARMTH",
+  "palette_state": "warm",
+  "layout": 5,
+  "variant": 1,
+  "lines": [
+   33,
+   34
+  ],
+  "moment": "Line 36 因为你太温暖: warm glow blooms around both nearly touching rings.",
+  "trigger": "Line 36 onset",
+  "end_event": "Line 37 坚强",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.06,
+   "z1": 1.1,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_WARMTH",
+   "constellation": 5,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "f_strong",
+  "t_start": 162.597156,
+  "scene": "final_chorus",
+  "kind": "final_chorus",
+  "motif": "G_STRONG",
+  "palette_state": "paper",
+  "layout": 3,
+  "variant": 1,
+  "lines": [
+   34,
+   35
+  ],
+  "moment": "Line 37 我会再变得坚强一点点: armour petals form briefly like a gold crown around the pink ring.",
+  "trigger": "Line 37 onset",
+  "end_event": "Line 38 柔软",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "pan_r",
+   "fx0": 900,
+   "fy0": 480,
+   "fx1": 1020,
+   "fy1": 480,
+   "z0": 1.1,
+   "z1": 1.04,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_STRONG",
+   "constellation": 3,
+   "palette_state": "paper"
+  }
+ },
+ {
+  "id": "f_soft",
+  "t_start": 166.037823,
+  "scene": "final_chorus",
+  "kind": "final_chorus",
+  "motif": "G_SOFT",
+  "palette_state": "warm",
+  "layout": 7,
+  "variant": 1,
+  "lines": [
+   35,
+   36
+  ],
+  "moment": "Line 38 因为你太柔软: crown melts into a rose ribbon bow tying gently around both rings.",
+  "trigger": "Line 38 onset",
+  "end_event": "Line 39 最终金色契约",
+  "enter": {
+   "type": "cut",
+   "dur": 0.0,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "cut",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.08,
+   "z1": 1.1,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_SOFT",
+   "constellation": 7,
+   "palette_state": "warm"
+  }
+ },
+ {
+  "id": "f_covenant_3",
+  "t_start": 168.419823,
+  "scene": "final_chorus",
+  "kind": "final_chorus",
+  "motif": "G_COVENANT",
+  "palette_state": "gold",
+  "layout": 4,
+  "variant": 4,
+  "lines": [
+   36,
+   37
+  ],
+  "moment": "Line 39 交换无名指金色的契约 (final): full golden festival, VOW modal stamps the largest wax seal, confetti ribbons.",
+  "trigger": "Line 39 onset",
+  "end_event": "Line 40 给彼此岁月",
+  "enter": {
+   "type": "zoom",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "zoom",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.16,
+   "z1": 1.0,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_COVENANT",
+   "constellation": 4,
+   "palette_state": "gold"
+  },
+  "reprise_of": "c2_covenant2"
+ },
+ {
+  "id": "f_years_3",
+  "t_start": 171.595823,
+  "scene": "final_chorus",
+  "kind": "final_chorus",
+  "motif": "G_FESTIVAL",
+  "palette_state": "gold",
+  "layout": 6,
+  "variant": 0,
+  "lines": [
+   37
+  ],
+  "moment": "Line 40 给彼此岁月: interlocked rings inside a wreath of ribbon and four-point stars, golden paper glowing.",
+  "trigger": "Line 40 onset",
+  "end_event": "Line 41 说好牵着手",
+  "enter": {
+   "type": "slices",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "slices",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.04,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_FESTIVAL",
+   "constellation": 6,
+   "palette_state": "gold"
+  },
+  "reprise_of": "c2_years2"
+ },
+ {
+  "id": "f_corridor_a",
+  "t_start": 173.977822,
+  "scene": "final_chorus",
+  "kind": "final_chorus",
+  "motif": "G_CORRIDOR",
+  "palette_state": "seal",
+  "layout": 2,
+  "variant": 0,
+  "lines": [
+   38
+  ],
+  "moment": "Line 41 说好从今以后都牵着手: interlocked rings stand at the entrance of a lantern-lit golden corridor.",
+  "trigger": "Line 41 onset",
+  "end_event": "Line 42 因为要走很远",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.05,
+   "z1": 1.12,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_CORRIDOR",
+   "constellation": 2,
+   "palette_state": "seal"
+  }
+ },
+ {
+  "id": "f_corridor_b",
+  "t_start": 177.153822,
+  "scene": "final_chorus",
+  "kind": "final_chorus",
+  "motif": "G_CORRIDOR",
+  "palette_state": "seal",
+  "layout": 5,
+  "variant": 1,
+  "lines": [
+   39
+  ],
+  "moment": "Line 42 因为要走很远: camera glides down the corridor as windows dim one by one into distant golden lanterns.",
+  "trigger": "Line 42 onset",
+  "end_event": "Seal cools to night loop point",
+  "enter": {
+   "type": "push",
+   "dur": 0.26466665,
+   "align": "end",
+   "motivation": "beat cut"
+  },
+  "transition": "push",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.08,
+   "z1": 1.14,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_CORRIDOR",
+   "constellation": 5,
+   "palette_state": "seal"
+  }
+ },
+ {
+  "id": "f_seal_cool",
+  "t_start": 180.065155,
+  "scene": "final_chorus",
+  "kind": "final_chorus",
+  "motif": "G_ENV_OPEN",
+  "palette_state": "night",
+  "layout": 0,
+  "variant": 9,
+  "lines": [],
+  "moment": "Outro seal cooling: light dims back to the exact plum night palette of t=0 so the live loop wraps seamlessly.",
+  "trigger": "Music fade 180.2s",
+  "end_event": "Loop restart at 181.2s",
+  "enter": {
+   "type": "wipe",
+   "dur": 0.26466665,
+   "align": "start",
+   "motivation": "beat cut"
+  },
+  "transition": "wipe",
+  "camera": {
+   "mode": "dolly",
+   "fx0": 960,
+   "fy0": 480,
+   "fx1": 960,
+   "fy1": 480,
+   "z0": 1.08,
+   "z1": 1.06,
+   "rot0": 0.0,
+   "rot1": 0.0
+  },
+  "allowStill": false,
+  "visual_spec": {
+   "motif": "G_ENV_OPEN",
+   "constellation": 0,
+   "palette_state": "night"
+  }
+ }
+]

@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "checks": {
+    "motion_check_pass": true,
+    "audio_sync_lt_5ms": true,
+    "aac_peak_safe": true
+  },
+  "mp4": "/media/user/Data/MV test/projects/miku_fxtk/output/miku_shoushitsu_fxtk_mw_1080p30.mp4",
+  "srt": "/media/user/Data/MV test/projects/miku_fxtk/output/miku_fxtk_mw_lyrics.srt",
+  "audio_delay_ms": 0.499,
+  "aac_peak": 0.8177,
+  "motion_summary": {
+    "interior_mad_median": 2.767,
+    "interior_frozen_lt0_5_pct": 2.8,
+    "cut_pixels_changed_gt25_median_pct_non_matchcut": 30.8,
+    "weak_cuts_lt20pct_pct_non_matchcut": 14.9,
+    "max_brightness_swings_per_1s": 1
+  },
+  "still_shots_below_threshold": []
+}

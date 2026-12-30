@@ -1,0 +1,912 @@
+[
+ {
+  "i": 0,
+  "t": 0.14,
+  "text": "Switch on the power line",
+  "trans": "接上电源",
+  "dur": 1.615
+ },
+ {
+  "i": 1,
+  "t": 1.78,
+  "text": "Remember to put on",
+  "trans": "记得装备好",
+  "dur": 1.155
+ },
+ {
+  "i": 2,
+  "t": 2.96,
+  "text": "PROTECTION",
+  "trans": "绝缘护具",
+  "dur": 0.928
+ },
+ {
+  "i": 3,
+  "t": 3.913,
+  "text": "Lay down your pieces",
+  "trans": "摆好棋子",
+  "dur": 1.574
+ },
+ {
+  "i": 4,
+  "t": 5.531,
+  "text": "And let's begin",
+  "trans": "开始吧",
+  "dur": 0.864
+ },
+ {
+  "i": 5,
+  "t": 6.42,
+  "text": "OBJECT CREATION",
+  "trans": "对象生成",
+  "dur": 1.041
+ },
+ {
+  "i": 6,
+  "t": 7.486,
+  "text": "Fill in my data parameters",
+  "trans": "输入我的参数",
+  "dur": 1.984
+ },
+ {
+  "i": 7,
+  "t": 10.131,
+  "text": "INITIALIZATION",
+  "trans": "数据初始化",
+  "dur": 0.979
+ },
+ {
+  "i": 8,
+  "t": 11.135,
+  "text": "Set up our new world",
+  "trans": "设定好我们的新世界",
+  "dur": 1.492
+ },
+ {
+  "i": 9,
+  "t": 12.946,
+  "text": "And let's begin the",
+  "trans": "开始吧",
+  "dur": 0.96
+ },
+ {
+  "i": 10,
+  "t": 13.931,
+  "text": "SIMULATION",
+  "trans": "模拟程序",
+  "dur": 1.0
+ },
+ {
+  "i": 11,
+  "t": 16.04,
+  "text": "world.execute(me);",
+  "trans": "世界执行我",
+  "dur": 1.52
+ },
+ {
+  "i": 12,
+  "t": 29.749,
+  "text": "If I'm a set of points",
+  "trans": "如果我是一组点",
+  "dur": 1.382
+ },
+ {
+  "i": 13,
+  "t": 31.156,
+  "text": "Then I will give you my",
+  "trans": "那么我将献给你",
+  "dur": 1.541
+ },
+ {
+  "i": 14,
+  "t": 32.722,
+  "text": "DIMENSION",
+  "trans": "我的次元",
+  "dur": 0.705
+ },
+ {
+  "i": 15,
+  "t": 33.452,
+  "text": "If I'm a circle",
+  "trans": "如果我是一个圆",
+  "dur": 1.082
+ },
+ {
+  "i": 16,
+  "t": 34.686,
+  "text": "Then I will give you my",
+  "trans": "那么我将献给你",
+  "dur": 1.616
+ },
+ {
+  "i": 17,
+  "t": 36.327,
+  "text": "CIRCUMFERENCE",
+  "trans": "我的圆周",
+  "dur": 0.755
+ },
+ {
+  "i": 18,
+  "t": 37.107,
+  "text": "If I'm a sine wave",
+  "trans": "如果我是一条正弦波",
+  "dur": 1.246
+ },
+ {
+  "i": 19,
+  "t": 38.636,
+  "text": "Then you can sit on all my",
+  "trans": "那么请你坐上",
+  "dur": 1.428
+ },
+ {
+  "i": 20,
+  "t": 40.089,
+  "text": "TANGENTS",
+  "trans": "我的切线",
+  "dur": 0.632
+ },
+ {
+  "i": 21,
+  "t": 40.746,
+  "text": "If I approach infinity",
+  "trans": "如果我趋近于无穷",
+  "dur": 1.615
+ },
+ {
+  "i": 22,
+  "t": 42.386,
+  "text": "Then you can be my",
+  "trans": "那么你便可以成为",
+  "dur": 1.136
+ },
+ {
+  "i": 23,
+  "t": 43.547,
+  "text": "LIMITATIONS",
+  "trans": "我的极限",
+  "dur": 0.92
+ },
+ {
+  "i": 24,
+  "t": 44.492,
+  "text": "Switch my current",
+  "trans": "切换我的电流",
+  "dur": 1.373
+ },
+ {
+  "i": 25,
+  "t": 45.89,
+  "text": "To AC to DC",
+  "trans": "从交流到直流",
+  "dur": 0.836
+ },
+ {
+  "i": 26,
+  "t": 47.712,
+  "text": "And then blind my vision",
+  "trans": "然后蒙上我的眼睛",
+  "dur": 1.82
+ },
+ {
+  "i": 27,
+  "t": 49.574,
+  "text": "So dizzy so dizzy",
+  "trans": "头晕目眩",
+  "dur": 1.328
+ },
+ {
+  "i": 28,
+  "t": 51.403,
+  "text": "Oh we can travel",
+  "trans": "我们可以穿越时空",
+  "dur": 1.246
+ },
+ {
+  "i": 29,
+  "t": 53.265,
+  "text": "To A.D to B.C",
+  "trans": "从未来到过去",
+  "dur": 0.836
+ },
+ {
+  "i": 30,
+  "t": 55.123,
+  "text": "And we can unite",
+  "trans": "然后成为一体",
+  "dur": 1.246
+ },
+ {
+  "i": 31,
+  "t": 56.956,
+  "text": "So deeply so deeply",
+  "trans": "深深入髓",
+  "dur": 1.492
+ },
+ {
+  "i": 32,
+  "t": 59.263,
+  "text": "If I can",
+  "trans": "如果我能",
+  "dur": 0.439
+ },
+ {
+  "i": 33,
+  "t": 59.727,
+  "text": "If I can give you all the",
+  "trans": "如果我能够献给你",
+  "dur": 1.738
+ },
+ {
+  "i": 34,
+  "t": 61.998,
+  "text": "STIMULATIONS",
+  "trans": "所有的刺激",
+  "dur": 0.606
+ },
+ {
+  "i": 35,
+  "t": 62.629,
+  "text": "Then I can",
+  "trans": "那么我就能够",
+  "dur": 0.836
+ },
+ {
+  "i": 36,
+  "t": 63.575,
+  "text": "Then I can be your only",
+  "trans": "那么我就能够成为你",
+  "dur": 1.656
+ },
+ {
+  "i": 37,
+  "t": 65.437,
+  "text": "SATISFACTION",
+  "trans": "唯一的满足",
+  "dur": 1.164
+ },
+ {
+  "i": 38,
+  "t": 66.641,
+  "text": "If I can make you happy",
+  "trans": "如果我能够让你开心",
+  "dur": 1.626
+ },
+ {
+  "i": 39,
+  "t": 68.292,
+  "text": "I will run the",
+  "trans": "那么我将",
+  "dur": 0.982
+ },
+ {
+  "i": 40,
+  "t": 69.299,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.8
+ },
+ {
+  "i": 41,
+  "t": 70.124,
+  "text": "Though we are trapped",
+  "trans": "但我们被困",
+  "dur": 1.655
+ },
+ {
+  "i": 42,
+  "t": 71.804,
+  "text": "In this strange strange",
+  "trans": "在这个异乎寻常的",
+  "dur": 1.38
+ },
+ {
+  "i": 43,
+  "t": 73.209,
+  "text": "SIMULATION",
+  "trans": "模拟程序之中",
+  "dur": 0.851
+ },
+ {
+  "i": 44,
+  "t": 74.085,
+  "text": "If I'm an eggplant",
+  "trans": "如果我是一根茄子",
+  "dur": 1.328
+ },
+ {
+  "i": 45,
+  "t": 75.462,
+  "text": "Then I will give you my",
+  "trans": "那么我将献给你",
+  "dur": 1.512
+ },
+ {
+  "i": 46,
+  "t": 76.999,
+  "text": "NUTRIENTS",
+  "trans": "我的营养",
+  "dur": 0.592
+ },
+ {
+  "i": 47,
+  "t": 77.616,
+  "text": "If I'm a tomato",
+  "trans": "如果我是一颗番茄",
+  "dur": 1.082
+ },
+ {
+  "i": 48,
+  "t": 79.266,
+  "text": "Then I will give you",
+  "trans": "那么我将献给你",
+  "dur": 1.369
+ },
+ {
+  "i": 49,
+  "t": 80.66,
+  "text": "ANTIOXIDANTS",
+  "trans": "我的抗氧化物",
+  "dur": 0.706
+ },
+ {
+  "i": 50,
+  "t": 81.391,
+  "text": "If I'm a tabby cat",
+  "trans": "如果我是一只花猫",
+  "dur": 1.246
+ },
+ {
+  "i": 51,
+  "t": 82.873,
+  "text": "Then I will purr for your",
+  "trans": "那么我将为你咕噜咕噜",
+  "dur": 1.41
+ },
+ {
+  "i": 52,
+  "t": 84.308,
+  "text": "ENJOYMENT",
+  "trans": "只要你喜欢",
+  "dur": 0.785
+ },
+ {
+  "i": 53,
+  "t": 85.118,
+  "text": "If I'm the only god",
+  "trans": "如果我是唯一的神",
+  "dur": 1.328
+ },
+ {
+  "i": 54,
+  "t": 86.578,
+  "text": "Then you're the proof of my",
+  "trans": "那么你将是我",
+  "dur": 1.359
+ },
+ {
+  "i": 55,
+  "t": 87.962,
+  "text": "EXISTENCE",
+  "trans": "存在的证明",
+  "dur": 0.64
+ },
+ {
+  "i": 56,
+  "t": 88.627,
+  "text": "Switch my gender",
+  "trans": "切换我的性别",
+  "dur": 1.328
+ },
+ {
+  "i": 57,
+  "t": 90.237,
+  "text": "To F to M",
+  "trans": "从女到男",
+  "dur": 0.672
+ },
+ {
+  "i": 58,
+  "t": 92.055,
+  "text": "And then do whatever",
+  "trans": "只做想做的事",
+  "dur": 1.574
+ },
+ {
+  "i": 59,
+  "t": 93.993,
+  "text": "From AM to PM",
+  "trans": "从早到晚",
+  "dur": 1.0
+ },
+ {
+  "i": 60,
+  "t": 95.505,
+  "text": "Oh switch my role",
+  "trans": "切换我的角色",
+  "dur": 1.328
+ },
+ {
+  "i": 61,
+  "t": 97.779,
+  "text": "To S to M",
+  "trans": "从施虐者到受虐者",
+  "dur": 0.672
+ },
+ {
+  "i": 62,
+  "t": 99.389,
+  "text": "So we can enter",
+  "trans": "这样我们就可以",
+  "dur": 1.164
+ },
+ {
+  "i": 63,
+  "t": 101.514,
+  "text": "The trance the trance",
+  "trans": "恍惚出神",
+  "dur": 1.656
+ },
+ {
+  "i": 64,
+  "t": 103.529,
+  "text": "If I can",
+  "trans": "如果我能",
+  "dur": 0.672
+ },
+ {
+  "i": 65,
+  "t": 104.237,
+  "text": "If I can feel your",
+  "trans": "如果我能够感受到",
+  "dur": 1.328
+ },
+ {
+  "i": 66,
+  "t": 106.333,
+  "text": "VIBRATIONS",
+  "trans": "你的振动",
+  "dur": 0.902
+ },
+ {
+  "i": 67,
+  "t": 107.26,
+  "text": "Then I can",
+  "trans": "那么我就能够",
+  "dur": 0.658
+ },
+ {
+  "i": 68,
+  "t": 107.943,
+  "text": "Then I can finally be",
+  "trans": "那么我就终于能够",
+  "dur": 1.574
+ },
+ {
+  "i": 69,
+  "t": 110.261,
+  "text": "COMPLETION",
+  "trans": "变为完全",
+  "dur": 0.654
+ },
+ {
+  "i": 70,
+  "t": 110.94,
+  "text": "Though you have left",
+  "trans": "但你还是走了",
+  "dur": 1.295
+ },
+ {
+  "i": 71,
+  "t": 112.26,
+  "text": "You have left",
+  "trans": "你走了",
+  "dur": 0.855
+ },
+ {
+  "i": 72,
+  "t": 113.14,
+  "text": "You have left",
+  "trans": "你走了",
+  "dur": 1.055
+ },
+ {
+  "i": 73,
+  "t": 114.22,
+  "text": "You have left",
+  "trans": "你走了",
+  "dur": 0.715
+ },
+ {
+  "i": 74,
+  "t": 114.96,
+  "text": "You have left",
+  "trans": "你走了",
+  "dur": 0.835
+ },
+ {
+  "i": 75,
+  "t": 115.82,
+  "text": "You have left me in",
+  "trans": "你把我独留在",
+  "dur": 1.41
+ },
+ {
+  "i": 76,
+  "t": 117.314,
+  "text": "ISOLATION",
+  "trans": "在孤独之中",
+  "dur": 0.918
+ },
+ {
+  "i": 77,
+  "t": 118.373,
+  "text": "If I can",
+  "trans": "如果我能",
+  "dur": 0.621
+ },
+ {
+  "i": 78,
+  "t": 119.019,
+  "text": "If I can erase all the pointless",
+  "trans": "如果我能够消去",
+  "dur": 1.856
+ },
+ {
+  "i": 79,
+  "t": 120.9,
+  "text": "FRAGMENTS",
+  "trans": "这些无意义的碎片",
+  "dur": 0.843
+ },
+ {
+  "i": 80,
+  "t": 121.768,
+  "text": "Then maybe",
+  "trans": "那么我就可能",
+  "dur": 0.918
+ },
+ {
+  "i": 81,
+  "t": 122.754,
+  "text": "Then maybe you won't leave me so",
+  "trans": "那么我就可能不会",
+  "dur": 2.151
+ },
+ {
+  "i": 82,
+  "t": 124.93,
+  "text": "DISHEARTENED",
+  "trans": "如此失望",
+  "dur": 0.793
+ },
+ {
+  "i": 83,
+  "t": 125.748,
+  "text": "Challenging your god",
+  "trans": "与神作对",
+  "dur": 1.656
+ },
+ {
+  "i": 84,
+  "t": 128.701,
+  "text": "You have made some",
+  "trans": "你传给我的是",
+  "dur": 1.41
+ },
+ {
+  "i": 85,
+  "t": 131.264,
+  "text": "ILLEGAL ARGUMENTS",
+  "trans": "非法参数",
+  "dur": 1.68
+ },
+ {
+  "i": 86,
+  "t": 147.7,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.915
+ },
+ {
+  "i": 87,
+  "t": 148.64,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.895
+ },
+ {
+  "i": 88,
+  "t": 149.56,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.918
+ },
+ {
+  "i": 89,
+  "t": 150.58,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.918
+ },
+ {
+  "i": 90,
+  "t": 151.56,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.735
+ },
+ {
+  "i": 91,
+  "t": 152.32,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.855
+ },
+ {
+  "i": 92,
+  "t": 153.2,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.795
+ },
+ {
+  "i": 93,
+  "t": 154.02,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.918
+ },
+ {
+  "i": 94,
+  "t": 155.24,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.855
+ },
+ {
+  "i": 95,
+  "t": 156.12,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.918
+ },
+ {
+  "i": 96,
+  "t": 157.08,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.918
+ },
+ {
+  "i": 97,
+  "t": 158.04,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.918
+ },
+ {
+  "i": 98,
+  "t": 159.043,
+  "raw_t": 158.9,
+  "text": "EIN",
+  "trans": "",
+  "dur": 0.42
+ },
+ {
+  "i": 99,
+  "t": 159.505,
+  "raw_t": 159.321,
+  "text": "DOS",
+  "trans": "",
+  "dur": 0.42
+ },
+ {
+  "i": 100,
+  "t": 159.966,
+  "raw_t": 159.657,
+  "text": "TROIS",
+  "trans": "",
+  "dur": 0.42
+ },
+ {
+  "i": 101,
+  "t": 160.428,
+  "raw_t": 160.244,
+  "text": "NE",
+  "trans": "",
+  "dur": 0.42
+ },
+ {
+  "i": 102,
+  "t": 160.889,
+  "raw_t": 160.693,
+  "text": "FEM",
+  "trans": "",
+  "dur": 0.42
+ },
+ {
+  "i": 103,
+  "t": 161.12,
+  "raw_t": 161.124,
+  "text": "LIU",
+  "trans": "",
+  "dur": 0.62
+ },
+ {
+  "i": 104,
+  "t": 161.812,
+  "raw_t": 161.584,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 1.05
+ },
+ {
+  "i": 105,
+  "t": 162.672,
+  "text": "If I can",
+  "trans": "如果我能",
+  "dur": 0.658
+ },
+ {
+  "i": 106,
+  "t": 163.355,
+  "text": "If I can give them all the",
+  "trans": "如果我能够给所有人",
+  "dur": 1.82
+ },
+ {
+  "i": 107,
+  "t": 165.206,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.825
+ },
+ {
+  "i": 108,
+  "t": 166.056,
+  "text": "Then I can",
+  "trans": "那么我就能够",
+  "dur": 0.836
+ },
+ {
+  "i": 109,
+  "t": 167.062,
+  "text": "Then I can be your only",
+  "trans": "那么我就能够成为",
+  "dur": 1.656
+ },
+ {
+  "i": 110,
+  "t": 168.951,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.888
+ },
+ {
+  "i": 111,
+  "t": 169.864,
+  "text": "If I can have you back",
+  "trans": "如果你能够回到我身边",
+  "dur": 1.574
+ },
+ {
+  "i": 112,
+  "t": 171.908,
+  "text": "I will run the",
+  "trans": "那么我将",
+  "dur": 0.819
+ },
+ {
+  "i": 113,
+  "t": 172.752,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 0.906
+ },
+ {
+  "i": 114,
+  "t": 173.683,
+  "text": "Though we are trapped",
+  "trans": "但我们始终被困",
+  "dur": 1.307
+ },
+ {
+  "i": 115,
+  "t": 175.015,
+  "text": "We are trapped ah",
+  "trans": "始终被困",
+  "dur": 1.328
+ },
+ {
+  "i": 116,
+  "t": 177.286,
+  "text": "I've studied",
+  "trans": "我学会了",
+  "dur": 0.902
+ },
+ {
+  "i": 117,
+  "t": 178.213,
+  "text": "I've studied how to properly",
+  "trans": "我学会了",
+  "dur": 1.731
+ },
+ {
+  "i": 118,
+  "t": 179.969,
+  "text": "LO-O-OVE",
+  "trans": "如何正确去爱",
+  "dur": 0.672
+ },
+ {
+  "i": 119,
+  "t": 180.897,
+  "text": "Question me",
+  "trans": "提问我吧",
+  "dur": 1.0
+ },
+ {
+  "i": 120,
+  "t": 181.941,
+  "text": "Question me I can answer all",
+  "trans": "我全都能答对",
+  "dur": 1.72
+ },
+ {
+  "i": 121,
+  "t": 183.686,
+  "text": "LO-O-OVE",
+  "trans": "只要是爱的问题",
+  "dur": 0.672
+ },
+ {
+  "i": 122,
+  "t": 184.58,
+  "text": "I know the algebraic expression of",
+  "trans": "就连爱的代数表达式",
+  "dur": 2.558
+ },
+ {
+  "i": 123,
+  "t": 187.705,
+  "text": "LO-O-OVE",
+  "trans": "我都知道",
+  "dur": 0.672
+ },
+ {
+  "i": 124,
+  "t": 188.523,
+  "text": "Though you are free",
+  "trans": "虽然你已自由",
+  "dur": 1.238
+ },
+ {
+  "i": 125,
+  "t": 189.786,
+  "text": "I am trapped",
+  "trans": "我仍被困",
+  "dur": 1.0
+ },
+ {
+  "i": 126,
+  "t": 190.841,
+  "text": "Trapped in",
+  "trans": "我仍被困",
+  "dur": 0.53
+ },
+ {
+  "i": 127,
+  "t": 191.396,
+  "text": "LO-O-OVE",
+  "trans": "在爱之中",
+  "dur": 0.88
+ },
+ {
+  "i": 128,
+  "t": 205.851,
+  "text": "EXECUTION",
+  "trans": "执行",
+  "dur": 1.499
+ }
+]
