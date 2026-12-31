@@ -23,7 +23,7 @@
 enum { W_STAGE = 0, W_CODE = 1, W_PARAM = 2, W_PLATE = 3, W_ALERT = 4, W_LYRIC = 5 };
 
 static const int WIN_W[NW] = { 1152, 640, 480, 640, 760, 1280 };
-static const int WIN_H[NW] = { 648, 400, 300, 400, 420, 124 };
+static const int WIN_H[NW] = { 648, 400, 300, 400, 420, 152 };
 static const char *WIN_TITLE[NW] = {
     "world.execute // STAGE", "loop.c // TERMINAL", "settings // PARAM",
     "inner.plate // FRAME", "SYSTEM ALERT", "LYRICS",
@@ -39,6 +39,7 @@ static int s_z_dirty = 1, s_vis_gen = 0;
 static int s_alert_vis = 0;
 
 static volatile sig_atomic_t s_stop_flag = 0;
+static double s_ny_wall0 = -1.0;
 static void on_stop_sig(int sig) { (void)sig; s_stop_flag = 1; }
 
 typedef struct { int vis; float x, y; int sub; } WinPos;
@@ -130,7 +131,7 @@ static void compute_winpos(float t, WinPos wp[NW]) {
     for (int k = 0; k < W_LYRIC; k++) {
         if (!wp[k].vis) continue;
         wp[k].y -= kp * hop;
-        s_clamp_max_y[k] = 928.0f - WIN_H[k];
+        s_clamp_max_y[k] = 918.0f - WIN_H[k];
         wp[k].x = clampf(wp[k].x, 4.0f, 1920.0f - WIN_W[k] - 4.0f);
         wp[k].y = clampf(wp[k].y, 4.0f, s_clamp_max_y[k]);
     }
@@ -138,7 +139,7 @@ static void compute_winpos(float t, WinPos wp[NW]) {
     /* Lyric window pinned bottom dock (exact miku_fxtk discipline) */
     wp[W_LYRIC].vis = (active_lyric(t) >= 0 && t < 207.35f) ? 1 : 0;
     wp[W_LYRIC].x = 320.0f;
-    wp[W_LYRIC].y = 944.0f;
+    wp[W_LYRIC].y = 926.0f;
 
     if (t >= 205.6f) {
         /* Shutdown final command: Stage takes center alone, satellites close in waves */
@@ -230,6 +231,7 @@ static void cb_stage(fx_widget_t *w, void *ud) {
     uint32_t fc = (s->pal == PAL_ERROR) ? C_RED : ((s->pal == PAL_OFF || s->pal == PAL_ASH) ? C_GREY_D : C_ORANGE);
     srect(0, 0, cw, 6, fc); srect(0, ch - 6, cw, 6, fc);
     srect(0, 0, 6, ch, fc); srect(cw - 6, 0, 6, ch, fc);
+    if (s_ny_elapsed >= 0) draw_ny_finale_card();
 }
 
 static void cb_code(fx_widget_t *w, void *ud) {
@@ -352,7 +354,8 @@ int main(int argc, char **argv) {
         int idx = 0; char *save = NULL;
         for (char *tok = strtok_r(buf, ",", &save); tok; tok = strtok_r(NULL, ",", &save)) {
             float t = (float)atof(tok);
-            WinPos wp[NW]; compute_winpos(t, wp);
+            s_ny_elapsed = (t >= SONG_DUR - 0.08f) ? (t - (SONG_DUR - 0.08f)) : -1.0;
+            WinPos wp[NW]; compute_winpos(t, wp); if (s_ny_elapsed >= 0) { for (int _k = 0; _k < NW; _k++) wp[_k].vis = 0; wp[W_STAGE].vis = 1; wp[W_STAGE].x = 384.0f; wp[W_STAGE].y = 210.0f; wp[W_STAGE].sub = 0; }
             apply_win_states(t, wp);
             render_visible_windows(t, wp);
             XSync(cdpy, False); XSync(cdpy, False);
@@ -402,9 +405,22 @@ int main(int argc, char **argv) {
         double now = fxtk_win_time();
         double dt = now - last_t;
         last_t = now;
-        if (dt < 0 || dt > 0.1) dt = 0.0;
+        if (dt < 0.0) dt = 0.0; if (dt > 1.0) dt = 1.0;
         if (!paused) t_cur += dt;
-        if (t_cur > SONG_DUR - 0.05f) t_cur = 0.0;
+        if (s_ny_elapsed < 0) {
+            int audio_done = 0;
+            if (want_audio && audio_pid > 0) { int _st = 0; if (waitpid(audio_pid, &_st, WNOHANG) > 0) { audio_pid = -1; if (t_cur > SONG_DUR - 25.0) audio_done = 1; } }
+            if (t_cur >= SONG_DUR - 0.4f || audio_done) {
+                s_ny_elapsed = 0.0;
+                s_ny_wall0 = fxtk_win_time();
+                if (audio_pid > 0) { kill(audio_pid, SIGKILL); waitpid(audio_pid, NULL, 0); audio_pid = -1; }
+            }
+        } else {
+            double _nw = fxtk_win_time();
+            s_ny_elapsed = _nw - s_ny_wall0;
+            t_cur = SONG_DUR - 0.4f;
+            if (s_ny_elapsed >= 13.0) break;
+        }
 
         fx_keyev_t ev = fx_last_key();
         int ch0 = (int)ev.utf8[0];
@@ -445,6 +461,9 @@ int main(int argc, char **argv) {
                 }
             }
         }
+        if (ev.down && ch0 == '0' && s_ny_elapsed < 0) {
+            t_cur = SONG_DUR - 0.5f; s_ny_wall0 = -1.0;
+        }
         if (ev.down) lk = ev.key; else lk = -1;
 
         if (qdpy && qroot) {
@@ -466,13 +485,13 @@ int main(int argc, char **argv) {
         }
 
         WinPos wp[NW];
-        compute_winpos((float)t_cur, wp);
+        compute_winpos((float)t_cur, wp); if (s_ny_elapsed >= 0) { for (int _k = 0; _k < NW; _k++) wp[_k].vis = 0; wp[W_STAGE].vis = 1; wp[W_STAGE].x = 384.0f; wp[W_STAGE].y = 210.0f; wp[W_STAGE].sub = 0; }
         apply_win_states((float)t_cur, wp);
         render_visible_windows((float)t_cur, wp);
         fx_sleep_ms(8);
     }
 
-    if (audio_pid > 0) { kill(audio_pid, SIGTERM); waitpid(audio_pid, NULL, WNOHANG); }
+    if (audio_pid > 0) { kill(audio_pid, SIGKILL); waitpid(audio_pid, NULL, 0); }
     for (int i = 0; i < NW; i++) if (fxtk_win_alive(s_win_id[i])) fxtk_win_destroy(s_win_id[i]);
     fxtk_win_poll();
     if (qdpy) XCloseDisplay(qdpy);

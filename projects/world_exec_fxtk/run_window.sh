@@ -1,4 +1,6 @@
 #!/bin/bash
+export SDL_AUDIODRIVER="${SDL_AUDIODRIVER:-pulseaudio}"
+export PULSE_LATENCY_MSEC="${PULSE_LATENCY_MSEC:-60}"
 # 《world.execute(me); — 桌面即肉身》实时原生多窗口演出（不输出视频文件，直接运行）
 # 默认静音；加 --sound 开启配乐；可附起始秒数（如 --sound 147.9 直接跳到 EXECUTION 死循环高潮）
 HERE="$(cd "$(dirname "$0")" && pwd)"

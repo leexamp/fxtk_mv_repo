@@ -8,3 +8,7 @@ output/*.mp4
 renders/
 __pycache__/
 *.pyc
+dist_win/
+dist/
+assets/clips/
+assets/poses/

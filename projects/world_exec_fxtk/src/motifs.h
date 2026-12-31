@@ -861,7 +861,7 @@ static void draw_motif_art(int m, int v, int pal, float t) {
         }
         draw_spark(cx, cy, SC(90 + 20 * kp), t * 3, C_ORANGE, C_ORANGE_H, 12);
         draw_spark(SX(520), SY(520), SC(76), -t * 2, C_ORANGE, C_CREAM, 12);
-        extrude_text("VIBRATIONS", SX(960), SY(980), 144, C_CREAM, C_ORANGE_D, 1, 0.05f);
+        extrude_text("VIBRATIONS", SX(960), fminf(SY(860), 880.0f), 132, C_CREAM, C_ORANGE_D, 1, 0.05f);
         break;
     }
 

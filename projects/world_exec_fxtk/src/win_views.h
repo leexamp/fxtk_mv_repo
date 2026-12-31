@@ -332,12 +332,43 @@ static void draw_plate_window(float t, const Shot *s) {
             }
         }
     } else {
-        /* Bold geometric spark + parameter bars */
-        draw_spark(230, 210, 78 + 12 * kick_pulse(t), t * 1.6f, acc, C_ORANGE_H, 12);
-        for (int i = 0; i < 5; i++) {
-            float f = 0.3f + 0.6f * (0.5f + 0.5f * sinf(t * 2.2f + i * 1.1f));
-            srect(350, 96 + i * 52, 230, 22, C_PANEL);
-            srect(350, 96 + i * 52, 230 * f, 22, acc);
+        /* Editorial lyric feature card — changes with every lyric line, never a repeated gear */
+        int li = -1; for (int i = 0; i < N_LYRICS; i++) { if (t >= LYR_T[i] - 0.02f && t < LYR_T[i] + LYR_DUR[i] + 0.25f) { li = i; break; } }
+        int card_style = (li >= 0) ? (li % 3) : 0;
+        uint32_t cbg = (card_style == 1) ? C_PAPER : C_INK;
+        uint32_t cacc = (s->pal == PAL_ERROR) ? C_RED : (card_style == 2 ? C_TOMATO_R : C_ORANGE);
+        uint32_t cfg = (card_style == 1) ? C_INK : C_CREAM;
+        srect(4, 32, cw - 8, ch - 36, cbg);
+        /* concentric kinetic accent rings on side */
+        float rx = (card_style == 2) ? cw - 140 : 120;
+        for (int r = 0; r < 3; r++) ringw(rx, ch * 0.48f, 55 + r * 26 + 8 * sinf(t * 5 + r), 4, mixc(cbg, cacc, 0.75f), 36);
+        const char *en = li >= 0 ? LYR_EN[li] : "world.execute(me);";
+        const char *zh = (li >= 0 && LYR_ZH[li]) ? LYR_ZH[li] : "桌面即肉身";
+        float tx_c = (card_style == 2) ? cw * 0.44f : cw * 0.56f;
+        int len = (int)strlen(en);
+        int fsz = len > 26 ? 34 : 48;
+        float lt = li >= 0 ? LYR_T[li] : 0, dur = li >= 0 ? LYR_DUR[li] : 2.0f;
+        float frac = clamp01((t - lt + 0.03f) / fmaxf(0.2f, dur * 0.85f));
+        srect(tx_c - 250, ch * 0.30f - 36, 500, 74, cbg);
+        txt_karaoke(en, tx_c, ch * 0.30f, fsz, mixc(cbg, cfg, 0.35f), cacc, 1, frac);
+        if (zh && zh[0]) {
+            /* whole-character reveal (never slice glyphs) */
+            char zbuf[256]; int maxb = (int)sizeof(zbuf) - 1, p0 = 0, cps = 0, total_cp = 0;
+            while (zh[total_cp]) { unsigned char cc = (unsigned char)zh[total_cp]; total_cp += (cc < 0x80 ? 1 : (cc < 0xE0 ? 2 : (cc < 0xF0 ? 3 : 4))); }
+            int want = (int)ceilf(clamp01(frac * 1.2f) * total_cp);
+            if (want < 2 && frac > 0.15f) want = 2;
+            while (zh[p0] && cps < want) {
+                unsigned char cc = (unsigned char)zh[p0];
+                int step = cc < 0x80 ? 1 : (cc < 0xE0 ? 2 : (cc < 0xF0 ? 3 : 4));
+                for (int k = 0; k < step && p0 + k < maxb; k++) { zbuf[p0 + k] = zh[p0 + k]; }
+                p0 += step; if (p0 > maxb) p0 = maxb; cps++;
+            }
+            zbuf[p0 < maxb ? p0 : maxb] = 0;
+            txt(zbuf, tx_c, ch * 0.53f, 24, cacc, 1);
+        }
+        for (int b = 0; b < 16; b++) {
+            float h = 10 + 44 * (0.5f + 0.5f * sinf(t * 9.0f + b * 0.9f));
+            srect(tx_c - 200 + b * 25, ch * 0.80f - h, 16, h, mixc(cbg, cacc, 0.85f));
         }
     }
     uint32_t frame_c = (m == M_EGGPLANT) ? C_EGGPL_P : (m == M_TOMATO ? C_TOMATO_R : (m == M_CAT ? C_CAT_GINGER : acc));
@@ -462,7 +493,7 @@ static void draw_lyric_window(float t) {
     if (t < FIRST_ORANGE_T || t >= 207.3f) acc = C_GREY;
     srect(0, 0, g_vw, 4, acc);
     srect(0, g_vh - 3, g_vw, 3, mixc(C_INK, acc, 0.6f));
-    srect(22, 22, 8, 72, acc);
+    srect(22, 30, 8, 86, acc);
 
     const char *en = LYR_EN[li];
     const char *zh = LYR_ZH[li];
@@ -480,9 +511,66 @@ static void draw_lyric_window(float t) {
     float frac = clamp01((t - lt + 0.03f) / span);
     txt_karaoke(en, xcenter, 46, fsz, C_KAR_DIM, brc, 1, frac);
     if (zh && zh[0]) {
-        txt_reveal(zh, xcenter, 96, 24, C_CREAM_D, 1, clamp01(frac * 1.15f));
+        char zb[256]; int maxb = 250, p0 = 0, cps = 0, total_cp = 0;
+        while (zh[total_cp]) { unsigned char cc = (unsigned char)zh[total_cp]; total_cp += (cc < 0x80 ? 1 : (cc < 0xE0 ? 2 : (cc < 0xF0 ? 3 : 4))); }
+        int want = (int)ceilf(clamp01(frac * 1.35f) * total_cp);
+        if (frac > 0.65f) want = total_cp;
+        while (zh[p0] && cps < want) {
+            unsigned char cc = (unsigned char)zh[p0];
+            int step = cc < 0x80 ? 1 : (cc < 0xE0 ? 2 : (cc < 0xF0 ? 3 : 4));
+            for (int k = 0; k < step; k++) { if (p0 < maxb) zb[p0] = zh[p0]; p0++; }
+            cps++;
+        }
+        zb[p0 < maxb ? p0 : maxb] = 0;
+        txt(zb, xcenter, 112, 34, C_CREAM, 1);
     }
     /* Bottom thin progress line */
     float df = clamp01((t - lt) / fmaxf(0.1f, dur));
     srect(40, g_vh - 7, (g_vw - 80) * df, 3, mixc(C_INK, acc, 0.7f));
 }
+
+
+static double s_ny_elapsed = -1.0;
+
+static void draw_ny_finale_card(void) {
+    if (s_ny_elapsed < 0) return;
+    float cw = s_cw, ch = s_ch;
+    setup_canvas((int)cw, (int)ch); stack_reset_clip();
+    float u = (float)s_ny_elapsed;
+    srect(0, 0, cw, ch, C_INK);
+    uint32_t acc = (u >= 7.6f) ? FX_RGB(255, 210, 74) : C_ORANGE;
+    srect(0, 0, cw, 6, acc); srect(0, ch - 6, cw, 6, acc);
+    srect(0, 0, 6, ch, acc); srect(cw - 6, 0, 6, ch, acc);
+    /* gentle accent corner brackets */
+    srect(24, 24, 90, 4, acc); srect(24, 24, 4, 90, acc);
+    srect(cw - 114, 24, 90, 4, acc); srect(cw - 28, 24, 4, 90, acc);
+    srect(cw * 0.5f - 390, ch * 0.26f, 780, ch * 0.56f, C_INK);
+    float kIn = out_cubic(clamp01((u - (u >= 7.6f ? 7.6f : (u >= 4.0f ? 4.0f : 0.0f))) / 0.35f));
+    srect(cw * 0.5f - 260.0f * kIn, ch * 0.24f, 520.0f * kIn, 4, acc);
+
+    /* Party confetti & golden sparks drifting in background */
+    for (int i = 0; i < 56; i++) {
+        float sd = (float)i * 13.7f;
+        float fall = fmodf(u * (55.0f + 40.0f * (i % 5) / 4.0f) + sd * 19.0f, ch + 40.0f) - 20.0f;
+        float sway = sinf(u * 2.2f + sd) * 36.0f;
+        float cxp = fmodf(sd * 41.0f + u * (12.0f + (i % 3) * 8.0f), cw);
+        uint32_t cc = (i % 3 == 0) ? FX_RGB(255, 210, 74) : (i % 3 == 1 ? C_ORANGE : C_TOMATO_R);
+        srect(cxp + sway, fall, 8.0f + (i % 3) * 3.0f, 6.0f + (i % 2) * 5.0f, cc);
+    }
+    if (u < 4.0f) {
+        txt("2026 · AI 奔涌的一年", cw * 0.5f, ch * 0.44f, 48, C_CREAM, 1);
+        txt("代码重构想象，热爱依然滚烫", cw * 0.5f, ch * 0.61f, 34, C_ORANGE_H, 1);
+        txt("world.execute(me);  —— 桌面即肉身", cw * 0.5f, ch * 0.76f, 24, C_GREY_L, 1);
+    } else if (u < 7.6f) {
+        txt("愿 AI 向前奔跑，人间总有星光", cw * 0.5f, ch * 0.43f, 48, C_CREAM, 1);
+        txt("新的一年，灵感自由生长，万事皆可期", cw * 0.5f, ch * 0.61f, 34, C_ORANGE_H, 1);
+        txt("TO THE NEW YEAR · 2027", cw * 0.5f, ch * 0.76f, 24, C_GREY_L, 1);
+    } else {
+        txt("2027 · 新年快乐", cw * 0.5f, ch * 0.38f, 68, FX_RGB(255, 214, 74), 1);
+        txt("world.execute(happiness);", cw * 0.5f, ch * 0.57f, 48, C_ORANGE, 1);
+        srect(cw * 0.5f - 220, ch * 0.65f, 440, 3, acc);
+        txt("感谢见证 2026 的爆发，一起奔赴新一年", cw * 0.5f, ch * 0.73f, 24, C_CREAM, 1);
+    }
+    if (u < 10.8f) txt("新元倒计时谢幕中 · 也可右键或 Esc 提前谢幕", cw * 0.5f, ch - 34, 16, C_GREY_L, 1);
+}
+

@@ -40,6 +40,14 @@ cd ../gouzhi_fxtk          && FXTK_DIR=/path/to/fxtk-pc-main bash src/build.sh
 cd ../miku_fxtk            && FXTK_DIR=/path/to/fxtk-pc-main bash src/build.sh
 ```
 
+## v1.1.0 更新（2026-12-31）
+
+- `world_exec_fxtk` 大幅优化：中文歌词整字弹出、PLATE 随歌词特写卡、标语牌防超框裁切；**只唱一遍不循环**，唱完自动进入 12.5 秒新年寄语终幕后**全窗口自动退出**；按 **`0`** 可随时一键直达新年寄语。新增 **Windows 交叉编译**（`src/build_win.sh` 产出单文件 `world_exec_mw.exe`，Win32 MCI 原生音频 + 自动清除置顶样式）。
+- 新增 `projects/dream_away_fxtk`（180 BPM 中文主歌词 6 窗版）、`projects/electric_hornet_fxtk`（实验小蜜蜂跳舞 6 窗版，含旋律钢琴卷帘窗）。
+- 新增 `tools/bga_optics/`：WebGL2 光学色散/薄膜干涉材质模块与 BGA 镜头模板。
+
+> 再次提醒：仓库与 Release **均不附带受版权保护的歌曲音源（WAV/MP3）或成片 MP4**。有声运行请本地自备合法音源转为对应文件名（见各项目 README）。
+
 ## 关于音源与歌词版权（重要）
 
 仓库与 Release **均不附带三首歌曲的音频文件（`source.wav` / `master.wav`）或成片 MP4**：

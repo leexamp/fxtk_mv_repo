@@ -1,4 +1,6 @@
 #!/bin/bash
+export SDL_AUDIODRIVER="${SDL_AUDIODRIVER:-pulseaudio}"
+export PULSE_LATENCY_MSEC="${PULSE_LATENCY_MSEC:-60}"
 # Launch LIVE fxtk multi-window MV on desktop. Silent by default; pass --sound to enable audio.
 HERE="$(cd "$(dirname "$0")" && pwd)"
 cd "$HERE"

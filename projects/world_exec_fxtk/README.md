@@ -26,16 +26,6 @@ bash run_window.sh --sound 147.9     # 从 147.9s EXECUTION 高潮直接开始�
 - 程序内部 `apply_win_states` 与 `miku_fxtk` 完全一致（仅切镜重排窗口间 z 序，只在显隐/整数位置变化时调 `show`/`move`），不再使用自定义 `XConfigureWindow(CWSibling)`，杜绝 `BadMatch` 崩溃。
 - **位置与 X11/Xorg**：窗口坐标由 `fxtk_win_move` 精确控制，在 Xorg 会话下原生 X11 位置最稳；Wayland 下经 XWayland 的无边框窗同样支持客户端坐标。想切换 Xorg 直接切换即可，无需改代码。
 
-## 编译与本地音源说明
-
-```bash
-cd projects/world_exec_fxtk
-FXTK_DIR=/path/to/fxtk-pc-main bash src/build.sh   # 编译 6 窗口实时程序
-./run_window.sh                                      # 静音直接运行（无需音频文件）
-./run_window.sh --sound                              # 有声：需本地 assets/audio/master.wav（48kHz WAV）
-```
-仓库与 Release 不附带歌曲音频；`--sound` 仅由外部 `ffplay` 播放你本地自备的 `assets/audio/master.wav`。
-
 ## 2. 颜色设定与文学编排
 
 - **AI 代码、执行火花与她的终端元素 = 终端磷光绿 `#3DFF7A`**；**你（用户光标/消息）= 奶油白 `#F2E8D5`**。

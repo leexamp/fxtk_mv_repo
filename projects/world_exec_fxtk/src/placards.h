@@ -235,6 +235,11 @@ static void placard_draw(int id, float cx, float cy, float target_h, int align, 
     if (align == 1) x -= dw * 0.5f;
     else if (align == 2) x -= dw;
     if (reveal_frac <= 0.0f) return;
+    if (dw > 1860.0f) { float k2 = 1860.0f / dw; dw *= k2; dh *= k2; }
+    if (x < 14.0f) x = 14.0f;
+    if (x + dw > 1906.0f) x = 1906.0f - dw;
+    if (y < 12.0f) y = 12.0f;
+    if (y + dh > 1068.0f) y = 1068.0f - dh;
     push_clip_v(x, y - 4, x + dw * clamp01(reveal_frac), y + dh + 4);
     fx_draw_image(im, (int)lroundf(x * s_kx), (int)lroundf(y * s_ky), (int)lroundf(dw * s_kx), (int)lroundf(dh * s_ky));
     pop_clip_px();

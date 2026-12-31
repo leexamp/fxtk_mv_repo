@@ -1,4 +1,6 @@
 #!/bin/bash
+export SDL_AUDIODRIVER="${SDL_AUDIODRIVER:-pulseaudio}"
+export PULSE_LATENCY_MSEC="${PULSE_LATENCY_MSEC:-60}"
 # 《勾指起誓》实时 6 原生窗口演出（fxtk，不输出 MP4）。默认静音，--sound [起始秒] 开配乐。
 HERE="$(cd "$(dirname "$0")" && pwd)"
 cd "$HERE"
